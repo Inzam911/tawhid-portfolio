@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="qatar" data-mode="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="السيرة الذاتية والبورتفوليو العلمي لمحمد توحيد الإسلام عبيد الله — معلم القرآن الكريم واللغة العربية والدراسات الإسلامية." />
+  <title>محمد توحيد الإسلام عبيد الله — البورتفوليو العلمي والمهني</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ========================
+       1. GULF COLOR PALETTES
+       ======================== */
+    :root,
+    html[data-theme="qatar"] {
+      --brand: #6E1431;           /* Qatar Royal Maroon (العنابي القطري) */
+      --brand-hover: #831A3B;
+      --brand-deep: #4A0B1F;
+      --brand-card: #5B1028;
+      --brand-soft: #F9EFF2;
+      --brand-text-on-light: #6E1431;
+      --accent: #C9A24D;          /* Warm Gulf Champagne Gold */
+      --accent-hover: #D8B464;
+      --accent-bright: #E8C97E;
+      --accent-soft: #F7F1E3;
+      --accent-ink: #8C661A;
+      --hero-g1: rgba(154, 34, 72, 0.48);
+      --hero-g2: rgba(110, 20, 49, 0.22);
+      --hero-g3: rgba(58, 8, 24, 0.90);
+    }
+
+    html[data-theme="gulf-navy"] {
+      --brand: #122C47;           /* Kuwait & Dubai Royal Navy */
+      --brand-hover: #1A3C60;
+      --brand-deep: #0B1B2D;
+      --brand-card: #153454;
+      --brand-soft: #EDF3F9;
+      --brand-text-on-light: #122C47;
+      --accent: #C9A24D;
+      --accent-hover: #D8B464;
+      --accent-bright: #E8C97E;
+      --accent-soft: #F7F1E3;
+      --accent-ink: #8C661A;
+      --hero-g1: rgba(34, 78, 122, 0.48);
+      --hero-g2: rgba(18, 44, 71, 0.22);
+      --hero-g3: rgba(9, 23, 39, 0.90);
+    }
+
+    html[data-theme="emerald"] {
+      --brand: #0B3B2E;           /* Arabian Royal Emerald */
+      --brand-hover: #125241;
+      --brand-deep: #07261E;
+      --brand-card: #0E4738;
+      --brand-soft: #EBF4F0;
+      --brand-text-on-light: #0B3B2E;
+      --accent: #C9A24D;
+      --accent-hover: #D8B464;
+      --accent-bright: #E8C97E;
+      --accent-soft: #F7F1E3;
+      --accent-ink: #8C661A;
+      --hero-g1: rgba(28, 108, 86, 0.46);
+      --hero-g2: rgba(11, 59, 46, 0.20);
+      --hero-g3: rgba(6, 36, 28, 0.88);
+    }
+
+    /* ========================
+       2. DAY & NIGHT MODES
+       ======================== */
+    html[data-mode="light"] {
+      --bg-page: #FAF8F4;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F4F1EA;
+      --bg-header: rgba(250, 248, 244, 0.94);
+      --text-main: #1A1D24;
+      --text-body: #3A3F4B;
+      --text-muted: #5F6675;
+      --border-color: #E5E0D6;
+      --border-strong: #D5CEC2;
+      --card-shadow: 0 10px 26px -12px rgba(20, 20, 28, 0.09);
+    }
+
+    html[data-mode="dark"] {
+      --bg-page: #0E1117;
+      --bg-surface: #161B24;
+      --bg-subtle: #1D2330;
+      --bg-header: rgba(14, 17, 23, 0.92);
+      --text-main: #F3F5F9;
+      --text-body: #CBD2DF;
+      --text-muted: #939CAE;
+      --border-color: #262E3D;
+      --border-strong: #374155;
+      --brand-soft: rgba(255, 255, 255, 0.08);
+      --brand-text-on-light: #E8C97E;
+      --accent-soft: rgba(201, 162, 77, 0.14);
+      --accent-ink: #E8C97E;
+      --card-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.45);
+    }
+
+    /* ========================
+       3. TYPOGRAPHY & BASE
+       ======================== */
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.78;
+    }
+
+    html[lang="ar"] h1,
+    html[lang="ar"] h2,
+    html[lang="ar"] h3,
+    html[lang="ar"] #hero-title,
+    html[lang="ar"] #nav-brand-name,
+    html[lang="ar"] #crest-highlight-value {
+      font-family: 'Noto Kufi Arabic', 'Cairo', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    html[lang="bn"] body {
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.65;
+    }
+
+    .font-arabic { font-family: 'Noto Kufi Arabic', 'Cairo', sans-serif; }
+    .font-bengali { font-family: 'Hind Siliguri', sans-serif; }
+    .font-latin { font-family: 'Inter', system-ui, sans-serif; }
+
+    /* ========================
+       4. SEMANTIC THEME CLASSES
+       ======================== */
+    .site-header {
+      background-color: var(--bg-header);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .hero-surface {
+      background-color: var(--brand);
+      background-image:
+        radial-gradient(circle at 85% 12%, var(--hero-g1) 0%, var(--hero-g2) 48%, var(--hero-g3) 100%),
+        url("data:image/svg+xml,%3Csvg width='88' height='88' viewBox='0 0 88 88' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E8C97E' stroke-width='0.7' stroke-opacity='0.11'%3E%3Cpath d='M44 4 L55 33 L84 44 L55 55 L44 84 L33 55 L4 44 L33 33 Z'/%3E%3Ccircle cx='44' cy='44' r='22'/%3E%3Ccircle cx='44' cy='44' r='6'/%3E%3Cpath d='M0 0 L18 18 M88 0 L70 18 M0 88 L18 70 M88 88 L70 70'/%3E%3C/g%3E%3C/svg%3E");
+      border: 1px solid rgba(232, 201, 126, 0.28);
+      box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.34);
+    }
+
+    .card-surface {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.25s ease;
+    }
+
+    .card-surface:hover {
+      border-color: var(--accent);
+      box-shadow: var(--card-shadow);
+    }
+
+    .subtle-surface {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+    }
+
+    .brand-panel {
+      background-color: var(--brand);
+      border: 1px solid rgba(232, 201, 126, 0.25);
+      color: #FFFFFF;
+    }
+
+    .text-main { color: var(--text-main); }
+    .text-body { color: var(--text-body); }
+    .text-muted { color: var(--text-muted); }
+    .text-brand { color: var(--brand-text-on-light); }
+    .text-accent-ink { color: var(--accent-ink); }
+    .border-theme { border-color: var(--border-color); }
+
+    .btn-brand {
+      background-color: var(--brand);
+      color: #FFFFFF;
+    }
+    .btn-brand:hover {
+      background-color: var(--brand-hover);
+    }
+
+    .btn-accent {
+      background-color: var(--accent);
+      color: #1A1305;
+    }
+    .btn-accent:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .badge-brand {
+      background-color: var(--brand-soft);
+      color: var(--brand-text-on-light);
+    }
+
+    .badge-accent {
+      background-color: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+
+    .tab-btn-active {
+      background-color: var(--brand);
+      color: #FFFFFF;
+      border-color: var(--brand);
+    }
+
+    .tab-btn-inactive {
+      background-color: var(--bg-surface);
+      color: var(--text-body);
+      border-color: var(--border-strong);
+    }
+
+    .tab-btn-inactive:hover {
+      border-color: var(--accent);
+      color: var(--text-main);
+    }
+
+    .progress-track {
+      background-color: var(--bg-subtle);
+    }
+    .progress-fill {
+      background-color: var(--brand);
+    }
+    html[data-mode="dark"] .progress-fill {
+      background-color: var(--accent);
+    }
+
+    .swatch-btn {
+      width: 20px;
+      height: 20px;
+      border-radius: 9999px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .swatch-btn.active {
+      transform: scale(1.12);
+      box-shadow: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--accent);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    #toast {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body {
+        background-color: #FFFFFF !important;
+        color: #111111 !important;
+        font-size: 13px !important;
+      }
+      .hero-surface, .brand-panel {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .card-surface {
+        break-inside: avoid;
+        box-shadow: none !important;
+        background-color: #FFFFFF !important;
+        color: #111111 !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased pb-20 md:pb-0">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 site-header backdrop-blur-md no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-2 sm:gap-3">
+        <!-- Brand -->
+        <a href="#hero" class="flex items-center gap-2.5 shrink-0 min-w-0">
+          <div class="w-9 h-9 rounded-lg flex items-center justify-center font-arabic font-bold text-lg border border-[#E8C97E]/40 shrink-0" style="background-color: var(--brand); color: #E8C97E;">
+            ت
+          </div>
+          <div class="leading-tight hidden sm:block min-w-0">
+            <div id="nav-brand-name" class="font-bold text-brand text-sm sm:text-base truncate">محمد توحيد الإسلام</div>
+            <div id="nav-brand-sub" class="text-[11px] text-muted truncate">معلم القرآن والشريعة</div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden xl:flex items-center gap-5 text-sm font-medium text-body">
+          <a href="#about" id="nav-about" class="hover:text-brand transition-colors whitespace-nowrap">نبذة</a>
+          <a href="#awards" id="nav-awards" class="hover:text-brand transition-colors whitespace-nowrap">الإنجازات</a>
+          <a href="#curriculum" id="nav-curriculum" class="hover:text-brand transition-colors whitespace-nowrap">منهج التعليم</a>
+          <a href="#experience" id="nav-experience" class="hover:text-brand transition-colors whitespace-nowrap">الخبرات</a>
+          <a href="#education" id="nav-education" class="hover:text-brand transition-colors whitespace-nowrap">المؤهلات</a>
+          <a href="#contact" id="nav-contact" class="hover:text-brand transition-colors whitespace-nowrap">التواصل</a>
+        </nav>
+
+        <!-- Controls: Color Swatches + Day/Night + Language + Download + Menu -->
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <!-- Gulf Color Switcher (3 Swatches) -->
+          <div class="inline-flex items-center gap-1.5 px-2 py-1.5 rounded-lg subtle-surface" role="group" aria-label="Color Theme">
+            <button type="button" data-theme-pick="qatar" class="swatch-btn active" style="background-color: #6E1431;" title="Qatar Maroon / العنابي القطري" aria-label="Qatar Maroon"></button>
+            <button type="button" data-theme-pick="gulf-navy" class="swatch-btn" style="background-color: #122C47;" title="Gulf Royal Navy / الكحلي الخليجي" aria-label="Gulf Royal Navy"></button>
+            <button type="button" data-theme-pick="emerald" class="swatch-btn" style="background-color: #0B3B2E;" title="Royal Emerald / الأخضر الملكي" aria-label="Royal Emerald"></button>
+          </div>
+
+          <!-- Day / Night Mode Toggle -->
+          <button type="button" id="btn-mode-toggle" class="p-2 rounded-lg subtle-surface text-main hover:border-[#C9A24D] transition-colors flex items-center justify-center" title="Day / Night Mode" aria-label="Toggle Day and Night Mode">
+            <span id="mode-icon-wrap" class="inline-flex items-center"><i data-lucide="moon" class="w-4 h-4"></i></span>
+          </button>
+
+          <!-- Language Switcher -->
+          <div class="inline-flex items-center p-0.5 sm:p-1 rounded-lg subtle-surface" role="group" aria-label="Language Switcher">
+            <button type="button" data-lang="ar" class="lang-btn px-2 py-1 text-xs font-semibold rounded-md transition-all font-arabic">العربية</button>
+            <button type="button" data-lang="bn" class="lang-btn px-2 py-1 text-xs font-semibold rounded-md transition-all font-bengali">বাংলা</button>
+            <button type="button" data-lang="en" class="lang-btn px-2 py-1 text-xs font-semibold rounded-md transition-all font-latin">EN</button>
+          </div>
+
+          <!-- Download CV -->
+          <button type="button" id="btn-open-download" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg btn-brand text-xs font-semibold transition-colors">
+            <i data-lucide="download" class="w-3.5 h-3.5 text-[#E8C97E]"></i>
+            <span id="btn-download-label">تحميل CV</span>
+          </button>
+
+          <!-- Print -->
+          <button type="button" id="btn-print" class="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg subtle-surface text-main text-xs font-semibold hover:border-[#C9A24D] transition-colors">
+            <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+            <span id="btn-print-label">طباعة</span>
+          </button>
+
+          <!-- Mobile / Tablet Menu -->
+          <button type="button" id="btn-mobile-menu" class="xl:hidden p-2 rounded-lg subtle-surface text-main" aria-label="Toggle Menu">
+            <i data-lucide="menu" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile / Tablet Nav Drawer -->
+      <div id="mobile-menu" class="hidden xl:hidden pb-4 pt-2 border-t border-theme">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm font-medium">
+          <a href="#about" class="mobile-nav-link px-3 py-2 rounded-lg card-surface text-brand" data-key="navAbout">نبذة</a>
+          <a href="#awards" class="mobile-nav-link px-3 py-2 rounded-lg card-surface text-brand" data-key="navAwards">الإنجازات</a>
+          <a href="#curriculum" class="mobile-nav-link px-3 py-2 rounded-lg card-surface text-brand" data-key="navCurriculum">منهج التعليم</a>
+          <a href="#experience" class="mobile-nav-link px-3 py-2 rounded-lg card-surface text-brand" data-key="navExperience">الخبرات</a>
+          <a href="#education" class="mobile-nav-link px-3 py-2 rounded-lg card-surface text-brand" data-key="navEducation">المؤهلات</a>
+          <a href="#contact" class="mobile-nav-link px-3 py-2 rounded-lg card-surface text-brand" data-key="navContact">التواصل</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-12 sm:space-y-16">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-surface rounded-2xl sm:rounded-3xl p-5 sm:p-9 lg:p-12 text-white relative overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+        <!-- Main Identity -->
+        <div class="lg:col-span-8 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-[#E8C97E]/35 text-[#F4DDA3] text-xs sm:text-sm font-medium">
+            <i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i>
+            <span id="hero-badge">طالب بكلية الشريعة والقانون — جامعة الأزهر الشريف</span>
+          </div>
+
+          <div class="space-y-2.5">
+            <h1 id="hero-name" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
+              محمد توحيد الإسلام عبيد الله
+            </h1>
+            <p id="hero-title" class="text-lg sm:text-xl text-[#E8C97E] font-medium">
+              معلّم القرآن الكريم واللغة العربية والدراسات الإسلامية
+            </p>
+          </div>
+
+          <p id="hero-summary" class="text-white/85 text-sm sm:text-base leading-relaxed max-w-2xl text-justify">
+            حائز على المركز العاشر في الدورة الخامسة والعشرين لجائزة دبي الدولية للقرآن الكريم عام 2022، ومشارك في جائزتي الكويت والأردن الدوليتين. أجمع بين 15 عامًا من التأصيل الشرعي في القرآن والتفسير والحديث والعقيدة، وخبرة عملية ممتدة في التعليم والإمامة والتحرير الشرعي والترجمة.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-2 no-print">
+            <button type="button" id="btn-hero-download" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl btn-accent font-bold text-sm transition-colors shadow-sm">
+              <i data-lucide="file-down" class="w-4 h-4"></i>
+              <span id="cta-download">تحميل CV (عربي / বাংলা / EN)</span>
+            </button>
+            <a href="https://wa.me/201556939098" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-white/12 text-white border border-white/25 font-semibold text-sm hover:bg-white/20 transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4 text-[#E8C97E]"></i>
+              <span id="cta-whatsapp">تواصل عبر واتساب</span>
+            </a>
+            <a href="mailto:mdtawhidulislamubaidullah1043@gmail.com" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-white/12 text-white border border-white/25 font-medium text-sm hover:bg-white/20 transition-colors">
+              <i data-lucide="mail" class="w-4 h-4 text-[#E8C97E]"></i>
+              <span id="cta-email">إرسال بريد إلكتروني</span>
+            </a>
+            <button type="button" id="btn-copy-summary" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-black/20 text-white border border-white/15 font-medium text-sm hover:bg-black/30 transition-colors">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span id="cta-copy">نسخ بيانات التواصل</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Calligraphic Scholarly Emblem Card -->
+        <div class="lg:col-span-4 flex justify-center lg:justify-end">
+          <div class="w-full max-w-xs bg-black/25 backdrop-blur-xs border border-[#E8C97E]/30 rounded-2xl p-6 text-center space-y-4">
+            <div class="mx-auto w-24 h-24 relative flex items-center justify-center">
+              <svg viewBox="0 0 120 120" class="w-24 h-24" aria-hidden="true">
+                <rect x="22" y="22" width="76" height="76" rx="4" fill="rgba(255,255,255,0.06)" stroke="#C9A24D" stroke-width="1.5" />
+                <rect x="22" y="22" width="76" height="76" rx="4" fill="rgba(255,255,255,0.06)" stroke="#C9A24D" stroke-width="1.5" transform="rotate(45 60 60)" />
+                <circle cx="60" cy="60" r="34" fill="rgba(0,0,0,0.28)" stroke="#E8C97E" stroke-width="1.2" />
+              </svg>
+              <span class="absolute font-arabic text-3xl font-bold text-[#E8C97E]">م ت</span>
+            </div>
+
+            <div class="space-y-1">
+              <div id="crest-highlight-title" class="text-xs uppercase tracking-wider text-[#E8C97E] font-semibold">
+                جائزة دبي الدولية للقرآن الكريم
+              </div>
+              <div id="crest-highlight-value" class="text-xl font-bold text-white">
+                المركز العاشر عالميًا — 2022
+              </div>
+              <div id="crest-highlight-sub" class="text-xs text-white/75">
+                الدورة الخامسة والعشرون • حكومة دبي
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-white/15 flex items-center justify-center gap-4 text-xs text-white/85">
+              <span class="inline-flex items-center gap-1">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#E8C97E]"></i>
+                <span id="crest-origin">كوميلا، بنغلاديش</span>
+              </span>
+              <span class="text-white/30">•</span>
+              <span class="inline-flex items-center gap-1">
+                <i data-lucide="landmark" class="w-3.5 h-3.5 text-[#E8C97E]"></i>
+                <span id="crest-azhar">الأزهر الشريف</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Key Metric Cards Inside Hero Footer -->
+      <div id="stats-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-8 pt-7 border-t border-white/15 relative z-10">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- ABOUT & SCHOLARLY PROFILE -->
+    <section id="about" class="scroll-mt-20 space-y-6">
+      <div>
+        <span id="about-kicker" class="text-xs font-bold uppercase tracking-wider text-accent-ink">الملف التعريفي</span>
+        <h2 id="about-heading" class="text-2xl sm:text-3xl font-bold text-brand mt-1">نبذة تعريفية ورؤية تعليمية</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 card-surface rounded-2xl p-6 sm:p-7 space-y-4">
+          <p id="about-p1" class="text-body leading-relaxed text-justify"></p>
+          <p id="about-p2" class="text-body leading-relaxed text-justify"></p>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-1 gap-4">
+          <div class="card-surface rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl badge-brand flex items-center justify-center shrink-0">
+              <i data-lucide="book-open" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 id="pillar1-title" class="font-bold text-brand text-base"></h3>
+              <p id="pillar1-desc" class="text-sm text-muted mt-1 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <div class="card-surface rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl badge-accent flex items-center justify-center shrink-0">
+              <i data-lucide="languages" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 id="pillar2-title" class="font-bold text-brand text-base"></h3>
+              <p id="pillar2-desc" class="text-sm text-muted mt-1 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <div class="card-surface rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl badge-brand flex items-center justify-center shrink-0">
+              <i data-lucide="scale" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 id="pillar3-title" class="font-bold text-brand text-base"></h3>
+              <p id="pillar3-desc" class="text-sm text-muted mt-1 leading-relaxed"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & AWARDS (FILTERABLE) -->
+    <section id="awards" class="scroll-mt-20 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span id="awards-kicker" class="text-xs font-bold uppercase tracking-wider text-accent-ink">سجل التميز والتكريم</span>
+          <h2 id="awards-heading" class="text-2xl sm:text-3xl font-bold text-brand mt-1">الإنجازات والجوائز الدولية والمحلية</h2>
+        </div>
+
+        <div id="award-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 no-print">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <div id="awards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3-LEVEL QURAN CURRICULUM -->
+    <section id="curriculum" class="scroll-mt-20 space-y-6">
+      <div>
+        <span id="curriculum-kicker" class="text-xs font-bold uppercase tracking-wider text-accent-ink">المنهجية التعليمية — معهد المنهل الإسلامي (AII)</span>
+        <h2 id="curriculum-heading" class="text-2xl sm:text-3xl font-bold text-brand mt-1">المستويات الثلاثة لتعليم القرآن الكريم</h2>
+      </div>
+
+      <div class="card-surface rounded-3xl p-5 sm:p-8 space-y-6">
+        <div id="curriculum-tabs" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div id="curriculum-detail" class="rounded-2xl subtle-surface p-6 sm:p-7">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE (FILTERABLE) -->
+    <section id="experience" class="scroll-mt-20 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span id="exp-kicker" class="text-xs font-bold uppercase tracking-wider text-accent-ink">المسيرة المهنية والدعوية</span>
+          <h2 id="exp-heading" class="text-2xl sm:text-3xl font-bold text-brand mt-1">الخبرات العملية</h2>
+        </div>
+
+        <div id="exp-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 no-print">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <div id="experience-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- ACADEMIC QUALIFICATIONS -->
+    <section id="education" class="scroll-mt-20 space-y-6">
+      <div>
+        <span id="edu-kicker" class="text-xs font-bold uppercase tracking-wider text-accent-ink">التأصيل الأكاديمي والشرعي</span>
+        <h2 id="edu-heading" class="text-2xl sm:text-3xl font-bold text-brand mt-1">المؤهلات العلمية</h2>
+      </div>
+
+      <div id="education-timeline" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- LANGUAGES & TRANSLATION MATRIX -->
+    <section id="languages" class="scroll-mt-20 space-y-6">
+      <div>
+        <span id="lang-kicker" class="text-xs font-bold uppercase tracking-wider text-accent-ink">المهارات اللغوية والترجمة</span>
+        <h2 id="lang-heading" class="text-2xl sm:text-3xl font-bold text-brand mt-1">اللغات وأزواج الترجمة</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div id="languages-grid" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="lg:col-span-5 brand-panel rounded-2xl p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 text-[#E8C97E] text-xs font-bold uppercase tracking-wider">
+              <i data-lucide="pen-tool" class="w-4 h-4"></i>
+              <span id="trans-badge">كاتب ومترجم</span>
+            </div>
+            <h3 id="trans-title" class="text-xl font-bold text-white">أزواج الترجمة التحريرية</h3>
+            <p id="trans-desc" class="text-sm text-white/80 leading-relaxed"></p>
+          </div>
+
+          <div id="translation-pairs" class="space-y-3">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONAL INFORMATION & CONTACT HUB -->
+    <section id="contact" class="scroll-mt-20 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <span id="contact-kicker" class="text-xs font-bold uppercase tracking-wider text-accent-ink">البيانات الرسمية والتواصل</span>
+          <h2 id="contact-heading" class="text-2xl sm:text-3xl font-bold text-brand mt-1">المعلومات الشخصية والتواصل المباشر</h2>
+        </div>
+
+        <button type="button" id="btn-toggle-personal" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl card-surface text-xs font-semibold text-main self-start sm:self-auto no-print">
+          <span id="icon-toggle-wrap" class="inline-flex items-center"><i data-lucide="eye-off" class="w-4 h-4"></i></span>
+          <span id="label-toggle-personal">إخفاء البيانات العائلية</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 card-surface rounded-2xl p-6 space-y-4">
+          <h3 id="personal-card-title" class="font-bold text-lg text-brand flex items-center gap-2">
+            <i data-lucide="id-card" class="w-5 h-5 text-accent-ink"></i>
+            <span>البطاقة التعريفية الرسمية</span>
+          </h3>
+          <div id="personal-details-grid" class="divide-y" style="border-color: var(--border-color);">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 card-surface rounded-2xl p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <h3 id="direct-contact-title" class="font-bold text-lg text-brand">قنوات التواصل السريع</h3>
+            <p id="direct-contact-desc" class="text-sm text-muted leading-relaxed"></p>
+          </div>
+
+          <div class="space-y-3">
+            <div class="p-4 rounded-xl subtle-surface flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-lg badge-brand flex items-center justify-center shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div class="min-w-0">
+                  <div id="label-phone" class="text-xs text-muted">الجوال / واتساب</div>
+                  <div class="font-latin font-semibold text-sm text-main truncate" dir="ltr">+20 155 693 9098</div>
+                </div>
+              </div>
+              <button type="button" id="btn-copy-phone" class="p-2 rounded-lg card-surface text-main shrink-0 no-print" title="Copy Phone">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="p-4 rounded-xl subtle-surface flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-lg badge-accent flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div class="min-w-0">
+                  <div id="label-email" class="text-xs text-muted">البريد الإلكتروني</div>
+                  <div class="font-latin font-semibold text-xs sm:text-sm text-main truncate" dir="ltr">mdtawhidulislamubaidullah1043@gmail.com</div>
+                </div>
+              </div>
+              <button type="button" id="btn-copy-email" class="p-2 rounded-lg card-surface text-main shrink-0 no-print" title="Copy Email">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 pt-1 no-print">
+            <a href="https://wa.me/201556939098" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl btn-brand text-sm font-semibold transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span id="btn-wa-short">واتساب</span>
+            </a>
+            <a href="mailto:mdtawhidulislamubaidullah1043@gmail.com" class="inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl badge-accent border border-[#C9A24D]/40 text-sm font-semibold transition-colors">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span id="btn-mail-short">بريد</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-theme mt-12" style="background-color: var(--bg-surface);">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-muted">
+      <div id="footer-name" class="font-semibold text-brand">محمد توحيد الإسلام عبيد الله</div>
+      <div id="footer-note">جميع المعلومات مستمدة من السيرة الذاتية الرسمية</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Quick-Action Bar (Phones Only) -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 site-header backdrop-blur-md border-t border-theme px-3 py-2 no-print">
+    <div class="grid grid-cols-3 gap-2">
+      <a href="https://wa.me/201556939098" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2.5 rounded-xl btn-brand text-xs font-semibold">
+        <i data-lucide="message-circle" class="w-3.5 h-3.5 text-[#E8C97E]"></i>
+        <span id="mob-wa">واتساب</span>
+      </a>
+      <a href="mailto:mdtawhidulislamubaidullah1043@gmail.com" class="flex items-center justify-center gap-1.5 py-2.5 rounded-xl subtle-surface text-main text-xs font-semibold">
+        <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+        <span id="mob-mail">بريد</span>
+      </a>
+      <button type="button" id="btn-mobile-download" class="flex items-center justify-center gap-1.5 py-2.5 rounded-xl btn-accent text-xs font-bold">
+        <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+        <span id="mob-dl">تحميل CV</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Trilingual CV Download Modal -->
+  <div id="download-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/65 backdrop-blur-xs p-4 no-print" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="card-surface rounded-2xl max-w-lg w-full p-5 sm:p-6 space-y-5 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b border-theme">
+        <div>
+          <h3 id="modal-title" class="text-xl font-bold text-brand">تحميل السيرة الذاتية المنظّمة</h3>
+          <p id="modal-subtitle" class="text-xs sm:text-sm text-muted mt-0.5">اختر اللغة المطلوبة لتحميل نسخة A4 أنيقة جاهزة للطباعة أو الحفظ كـ PDF</p>
+        </div>
+        <button type="button" id="btn-close-modal" class="p-1.5 rounded-lg subtle-surface text-muted hover:text-main" aria-label="Close">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="space-y-3">
+        <div class="subtle-surface rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="font-arabic font-bold text-base text-main">السيرة الذاتية — العربية (RTL)</div>
+            <div class="text-xs text-muted font-latin">CV_Tawhidul_Islam_Arabic.html • A4 Print-Ready</div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" data-dl-lang="ar" data-dl-mode="file" class="dl-action-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg btn-brand text-xs font-semibold transition-colors">
+              <i data-lucide="download" class="w-3.5 h-3.5 text-[#E8C97E]"></i>
+              <span class="dl-file-text">تحميل</span>
+            </button>
+            <button type="button" data-dl-lang="ar" data-dl-mode="print" class="dl-action-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-lg badge-accent border border-[#C9A24D]/40 text-xs font-semibold transition-colors">
+              <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+              <span>PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="subtle-surface rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="font-bengali font-bold text-base text-main">জীবনবৃত্তান্ত — বাংলা (Bengali)</div>
+            <div class="text-xs text-muted font-latin">CV_Tawhidul_Islam_Bengali.html • A4 Print-Ready</div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" data-dl-lang="bn" data-dl-mode="file" class="dl-action-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg btn-brand text-xs font-semibold transition-colors">
+              <i data-lucide="download" class="w-3.5 h-3.5 text-[#E8C97E]"></i>
+              <span class="dl-file-text">تحميل</span>
+            </button>
+            <button type="button" data-dl-lang="bn" data-dl-mode="print" class="dl-action-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-lg badge-accent border border-[#C9A24D]/40 text-xs font-semibold transition-colors">
+              <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+              <span>PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="subtle-surface rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="font-latin font-bold text-sm sm:text-base text-main">Curriculum Vitae — English</div>
+            <div class="text-xs text-muted font-latin">CV_Tawhidul_Islam_English.html • A4 Print-Ready</div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" data-dl-lang="en" data-dl-mode="file" class="dl-action-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg btn-brand text-xs font-semibold transition-colors">
+              <i data-lucide="download" class="w-3.5 h-3.5 text-[#E8C97E]"></i>
+              <span class="dl-file-text">تحميل</span>
+            </button>
+            <button type="button" data-dl-lang="en" data-dl-mode="print" class="dl-action-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-lg badge-accent border border-[#C9A24D]/40 text-xs font-semibold transition-colors">
+              <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+              <span>PDF</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <p id="modal-tip" class="text-xs text-muted leading-relaxed">
+        ملاحظة: الملف المحمّل يعمل بدون إنترنت ومنسّق بمقاس A4؛ افتحه في أي متصفح واضغط على «طباعة / حفظ كـ PDF».
+      </p>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="fixed bottom-16 md:bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl text-white text-sm font-medium shadow-lg border border-[#E8C97E]/40 opacity-0 pointer-events-none translate-y-3 flex items-center gap-2" style="background-color: var(--brand);">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8C97E]"></i>
+    <span id="toast-message">تم النسخ بنجاح</span>
+  </div>
+
+  <script>
+    const THEME_META = {
+      qatar: { hex: '#6E1431', ar: 'العنابي القطري', bn: 'কাতার মেরুন থিম', en: 'Qatar Maroon' },
+      'gulf-navy': { hex: '#122C47', ar: 'الكحلي الخليجي (الكويت ودبي)', bn: 'গালফ রয়্যাল নেভি থিম', en: 'Gulf Royal Navy' },
+      emerald: { hex: '#0B3B2E', ar: 'الأخضر الملكي', bn: 'রয়্যাল এমারাল্ড থিম', en: 'Royal Emerald' }
+    };
+
+    const DATA = {
+      ar: {
+        dir: 'rtl',
+        fileSuffix: 'Arabic',
+        pageTitle: 'محمد توحيد الإسلام عبيد الله — البورتفوليو العلمي والمهني',
+        navBrandName: 'محمد توحيد الإسلام',
+        navBrandSub: 'معلم القرآن والشريعة',
+        navAbout: 'نبذة',
+        navAwards: 'الإنجازات',
+        navCurriculum: 'منهج التعليم',
+        navExperience: 'الخبرات',
+        navEducation: 'المؤهلات',
+        navContact: 'التواصل',
+        btnPrint: 'طباعة',
+        btnDownloadLabel: 'تحميل CV',
+        heroBadge: 'طالب بكلية الشريعة والقانون — جامعة الأزهر الشريف',
+        heroName: 'محمد توحيد الإسلام عبيد الله',
+        heroTitle: 'معلّم القرآن الكريم واللغة العربية والدراسات الإسلامية',
+        heroSummary: 'حائز على المركز العاشر في الدورة الخامسة والعشرين لجائزة دبي الدولية للقرآن الكريم عام 2022، ومشارك في جائزتي الكويت والأردن الدوليتين. أجمع بين 15 عامًا من التأصيل الشرعي في القرآن والتفسير والحديث والعقيدة، وخبرة عملية ممتدة في التعليم والإمامة والتحرير الشرعي والترجمة.',
+        ctaDownload: 'تحميل CV (عربي / বাংলা / EN)',
+        ctaWhatsapp: 'تواصل عبر واتساب',
+        ctaEmail: 'إرسال بريد إلكتروني',
+        ctaCopy: 'نسخ بيانات التواصل',
+        crestTitle: 'جائزة دبي الدولية للقرآن الكريم',
+        crestValue: 'المركز العاشر عالميًا — 2022',
+        crestSub: 'الدورة الخامسة والعشرون • حكومة دبي',
+        crestOrigin: 'كوميلا، بنغلاديش',
+        crestAzhar: 'الأزهر الشريف',
+        stats: [
+          { num: '15+', label: 'عامًا في دراسة القرآن والعلوم الشرعية', icon: 'book-marked' },
+          { num: '12', label: 'عامًا إمامًا لصلاة التراويح (DOHS)', icon: 'moon-star' },
+          { num: '9', label: 'جوائز ومراتب دولية ومحلية وأكاديمية', icon: 'trophy' },
+          { num: '4', label: 'لغات متقنة و3 أزواج ترجمة تحريرية', icon: 'globe' }
+        ],
+        aboutKicker: 'الملف التعريفي',
+        aboutHeading: 'نبذة تعريفية ورؤية تعليمية',
+        aboutP1: 'حصلتُ على المركز العاشر في الدورة الخامسة والعشرين لجائزة دبي الدولية للقرآن الكريم عام 2022، وشاركتُ في جائزة الكويت الدولية لحفظ القرآن الكريم عام 2022، كما شاركتُ في مسابقة المملكة الأردنية الهاشمية الدولية للقرآن الكريم في الأردن عام 2012.',
+        aboutP2: 'درستُ القرآن الكريم والتفسير والحديث والعقيدة مدة خمسة عشر عامًا في بنغلاديش، وأتممتُ سنتين في الدراسات الشرعية والبحث في الفقه الإسلامي. وأدرس حاليًا مرحلة الليسانس (البكالوريوس) بكلية الشريعة والقانون – قسم الشريعة الإسلامية – بجامعة الأزهر.',
+        pillar1Title: 'تعليم القرآن بأسلوب مبسّط',
+        pillar1Desc: 'تقديم أحكام التلاوة والتجويد والحفظ بمنهجية سلسة وعملية دون تعقيد في القواعد، مما يسهل الاستيعاب لمختلف الأعمار والمستويات.',
+        pillar2Title: 'الكتابة والترجمة متعددة اللغات',
+        pillar2Desc: 'خبرة في الكتابة والترجمة العلمية والأدبية من العربية والأردية والإنجليزية إلى اللغة البنغالية بدقة وأمانة.',
+        pillar3Title: 'البحث الفقهي والتحرير الشرعي',
+        pillar3Desc: 'تخصص لمدة سنتين في البحث الفقهي والحلول الشرعية، إلى جانب خبرة عملية كمحرر شرعي في مركز الشيخ أرشد المدني.',
+        awardsKicker: 'سجل التميز والتكريم',
+        awardsHeading: 'الإنجازات والجوائز الدولية والمحلية',
+        awardFilters: [
+          { id: 'all', label: 'الكل (9)' },
+          { id: 'international', label: 'دولية (3)' },
+          { id: 'national', label: 'مسابقات وطنية (2)' },
+          { id: 'academic', label: 'تفوق أكاديمي (4)' }
+        ],
+        awards: [
+          { category: 'international', rank: 'المركز العاشر', title: 'جائزة دبي الدولية للقرآن الكريم', org: 'حكومة دبي (الدورة 25)', date: 'أبريل 2022', featured: true, badge: 'دولي' },
+          { category: 'international', rank: 'مشارك دولي', title: 'جائزة الكويت الدولية لحفظ القرآن الكريم', org: 'حكومة الكويت', date: 'أكتوبر 2022', featured: true, badge: 'دولي' },
+          { category: 'international', rank: 'مشارك دولي', title: 'مسابقة المملكة الأردنية الهاشمية الدولية للقرآن الكريم', org: 'حكومة الأردن', date: 'أبريل 2012', featured: true, badge: 'دولي' },
+          { category: 'national', rank: 'المركز الأول', title: 'مسابقة مؤسسة حُفّاظ القرآن', org: 'مجلس الحفظ في بنغلاديش', date: 'يناير 2009', featured: false, badge: 'وطني' },
+          { category: 'national', rank: 'المركز الثامن', title: 'مسابقة «بي إتش بي قرآنير آلو»', org: 'مجموعة PHP بنغلاديش', date: 'مارس 2010', featured: false, badge: 'وطني' },
+          { category: 'academic', rank: 'تقدير الممتاز', title: 'مرحلة التكميل (دورة الحديث)', org: 'الهيئة العليا للجامعات القومية — بنغلاديش', date: 'مجلس التعليم الديني', featured: false, badge: 'أكاديمي' },
+          { category: 'academic', rank: 'المركز 25', title: 'مرحلة الفضيلة', org: 'وفاق المدارس العربية — بنغلاديش', date: 'مجلس التعليم الديني', featured: false, badge: 'أكاديمي' },
+          { category: 'academic', rank: 'المركز 37', title: 'مرحلة الثانوية العليا', org: 'وفاق المدارس العربية — بنغلاديش', date: 'مجلس التعليم الديني', featured: false, badge: 'أكاديمي' },
+          { category: 'academic', rank: 'المركز 40', title: 'مرحلة المتوسطة', org: 'وفاق المدارس العربية — بنغلاديش', date: 'مجلس التعليم الديني', featured: false, badge: 'أكاديمي' }
+        ],
+        curriculumKicker: 'المنهجية التعليمية — معهد المنهل الإسلامي (AII)',
+        curriculumHeading: 'المستويات الثلاثة لتعليم القرآن الكريم',
+        curriculumLevels: [
+          {
+            id: 0,
+            tag: 'المستوى الأول',
+            title: 'التأسيس والقاعدة النورانية',
+            subtitle: 'تعلّم الحروف والكلمات العربية الأساسية لقراءة القرآن',
+            description: 'مرحلة تأسيسية متقنة تهدف إلى تمكين المتعلم من نطق الحروف العربية من مخارجها الصحيحة وربط الكلمات للانطلاق نحو تلاوة القرآن الكريم بثقة عبر منهج القاعدة النورانية.',
+            highlights: ['إتقان مخارج الحروف العربية الأساسية', 'قراءة الكلمات والجمل القرآنية تدريجيًا', 'أسلوب مبسّط يناسب المبتدئين دون تعقيد']
+          },
+          {
+            id: 1,
+            tag: 'المستوى الثاني',
+            title: 'التلاوة وأحكام التجويد',
+            subtitle: 'تعليم القرآن الكريم مع أحكام التجويد (القواعد)',
+            description: 'تطبيق عملي ومنهجي لأحكام التجويد أثناء تلاوة القرآن الكريم، مع تبسيط القواعد النظرية والتركيز على الإتقان السماعي والأدائي لتحسين التلاوة.',
+            highlights: ['تطبيق عملي لأحكام التجويد الأساسية', 'تصحيح التلاوة وتقويم الأداء الصوتي', 'شرح ميسّر للقواعد بعيدًا عن التعقيد']
+          },
+          {
+            id: 2,
+            tag: 'المستوى الثالث',
+            title: 'الحفظ والدراسات الإسلامية',
+            subtitle: 'حفظ القرآن الكريم مع التجويد والدراسات الإسلامية (الإسلام الأساسي)',
+            description: 'برنامج متكامل يجمع بين حفظ كتاب الله المتقن مع مراعاة أحكام التجويد، وتزويد الطالب بأساسيات العلوم الشرعية والآداب الإسلامية الضرورية.',
+            highlights: ['خطة حفظ ومراجعة منتظمة مع التجويد', 'ترسيخ أساسيات العقيدة والعبادات (الإسلام الأساسي)', 'متابعة فردية مستمرة لجودة الحفظ']
+          }
+        ],
+        expKicker: 'المسيرة المهنية والدعوية',
+        expHeading: 'الخبرات العملية',
+        expFilters: [
+          { id: 'all', label: 'الكل (6)' },
+          { id: 'teaching', label: 'التدريس (3)' },
+          { id: 'imamate', label: 'الإمامة والخطابة (2)' },
+          { id: 'editorial', label: 'التحرير الشرعي (1)' }
+        ],
+        experiences: [
+          { category: 'teaching', role: 'معلّم القرآن والدراسات الإسلامية', org: 'معهد المنهل الإسلامي (AII)', duration: '4 سنوات', period: 'مارس 2021 – مايو 2025', desc: 'التدريس في ثلاثة مستويات متدرجة: القاعدة النورانية، تعليم القرآن مع التجويد، وحفظ القرآن الكريم مع الدراسات الإسلامية الأساسية.' },
+          { category: 'imamate', role: 'إمام صلاة التراويح', org: 'DOHS – مهاخالي، دكا', duration: '12 عامًا', period: 'مايو 2013 – أبريل 2025', desc: 'إمامة المصلين في صلاة التراويح وختم القرآن الكريم لمدة اثني عشر عامًا متواصلة في منطقة DOHS مهاخالي.' },
+          { category: 'imamate', role: 'إمام وخطيب سابق', org: 'جامع مانيك ناجار، دكا', duration: '4 سنوات', period: 'دكا، بنغلاديش', desc: 'إمامة الصلوات الخمس وإلقاء خطب الجمعة والدروس الدينية والتوجيه المجتمعي في جامع مانيك ناجار.' },
+          { category: 'teaching', role: 'معلّم', org: 'مدرسة تعليم الإسلام الدولية', duration: '3 سنوات', period: 'تعليم دولي', desc: 'تدريس القرآن الكريم والعلوم الشرعية والتربية الإسلامية للطلاب في بيئة تعليمية دولية لمدة ثلاث سنوات.' },
+          { category: 'teaching', role: 'معلّم', org: 'مدرسة مدينة العلوم الإسلامية', duration: 'خبرة تدريسية', period: 'بنغلاديش', desc: 'المساهمة في تدريس المواد الشرعية والقرآن الكريم وتوجيه الطلاب علميًا وتربويًا.' },
+          { category: 'editorial', role: 'محرّر شرعي', org: 'مركز الشيخ أرشد المدني', duration: 'تحرير وبحث', period: 'بنغلاديش', desc: 'مراجعة وتحرير المحتوى الشرعي والبحوث الإسلامية والتأكد من دقتها العلمية واللغوية.' }
+        ],
+        eduKicker: 'التأصيل الأكاديمي والشرعي',
+        eduHeading: 'المؤهلات العلمية',
+        education: [
+          { period: 'حاليًا (قيد الدراسة)', degree: 'ليسانس (بكالوريوس) الشريعة والقانون', field: 'قسم الشريعة الإسلامية', inst: 'جامعة الأزهر الشريف', desc: 'دراسة جامعية متخصصة في الشريعة الإسلامية والقانون في أعرق مؤسسة إسلامية عالمية.', current: true },
+          { period: 'يناير 2020 – ديسمبر 2022', degree: 'دورة تخصصية في الفقه الإسلامي (سنتان)', field: 'البحث الفقهي والحلول الشرعية', inst: 'دار الفكر والإرشاد', desc: 'إتمام دورة كاملة مدتها سنتان في البحث الفقهي المتقدم واستنباط الحلول الشرعية المعاصرة.', current: false },
+          { period: 'يناير 2015 – أكتوبر 2020', degree: 'الدراسات الإسلامية العليا (6 سنوات)', field: 'الفقه الإسلامي والحديث والتفسير', inst: 'الجامعة الشرعية مالي باغ، دكا', desc: 'إتمام ست سنوات من الدراسة المعمقة في الفقه الإسلامي وأصوله والحديث النبوي والتفسير.', current: false },
+          { period: 'يناير 2011 – ديسمبر 2014', degree: 'تأصيل اللغات الشرقية (4 سنوات)', field: 'العربية والأردية والفارسية', inst: 'الجامعة الربانية العربية، دكا', desc: 'إتمام أربع سنوات في دراسة قواعد وآداب اللغات العربية والأردية والفارسية.', current: false }
+        ],
+        langKicker: 'المهارات اللغوية والترجمة',
+        langHeading: 'اللغات وأزواج الترجمة',
+        languages: [
+          { name: 'البنغالية', level: 'اللغة الأم', pct: 100, note: 'إتقان كامل في الكتابة والتحرير والترجمة' },
+          { name: 'العربية', level: 'إتقان علمي وأكاديمي', pct: 95, note: 'لغة الدراسة في الأزهر والتدريس والترجمة' },
+          { name: 'الإنجليزية', level: 'إتقان مهني', pct: 85, note: 'التواصل الدولي والترجمة إلى البنغالية' },
+          { name: 'الأردية', level: 'إتقان علمي وأدبي', pct: 90, note: 'دراسة 4 سنوات والترجمة إلى البنغالية (إلى جانب الفارسية)' }
+        ],
+        transBadge: 'كاتب ومترجم',
+        transTitle: 'أزواج الترجمة التحريرية',
+        transDesc: 'ترجمة احترافية للنصوص الشرعية والفكرية والتعليمية بأسلوب رصين وواضح.',
+        translationPairs: [
+          { from: 'العربية', to: 'البنغالية', tag: 'نصوص شرعية وأدبية' },
+          { from: 'الأردية', to: 'البنغالية', tag: 'بحوث وكتب إسلامية' },
+          { from: 'الإنجليزية', to: 'البنغالية', tag: 'مقالات ومحتوى تعليمي' }
+        ],
+        contactKicker: 'البيانات الرسمية والتواصل',
+        contactHeading: 'المعلومات الشخصية والتواصل المباشر',
+        personalCardTitle: 'البطاقة التعريفية الرسمية',
+        toggleHideFamily: 'إخفاء البيانات العائلية',
+        toggleShowFamily: 'إظهار البيانات العائلية',
+        personalFields: [
+          { label: 'الاسم الكامل', value: 'محمد توحيد الإسلام عبيد الله', family: false },
+          { label: 'اسم الأب', value: 'محمد دلاور حسين', family: true },
+          { label: 'اسم الأم', value: 'آمنة بيغم', family: true },
+          { label: 'تاريخ الميلاد', value: '15-01-1998', family: false },
+          { label: 'العنوان', value: 'موندوك، سوناي موري بازار – 3561، بارورا، كوميلا، بنغلاديش', family: false }
+        ],
+        directContactTitle: 'قنوات التواصل السريع',
+        directContactDesc: 'متاح للتعاون في تعليم القرآن الكريم واللغة العربية، والترجمة والتحرير الشرعي، والفرص الأكاديمية.',
+        labelPhone: 'الجوال / واتساب',
+        labelEmail: 'البريد الإلكتروني',
+        btnWaShort: 'واتساب',
+        btnMailShort: 'بريد إلكتروني',
+        mobWa: 'واتساب',
+        mobMail: 'بريد',
+        mobDl: 'تحميل CV',
+        modalTitle: 'تحميل السيرة الذاتية المنظّمة',
+        modalSubtitle: 'اختر اللغة المطلوبة لتحميل نسخة A4 أنيقة جاهزة للطباعة أو الحفظ كـ PDF',
+        dlFileText: 'تحميل ملف',
+        modalTip: 'ملاحظة: الملف المحمّل يعمل بدون إنترنت ومنسّق بمقاس A4؛ افتحه في أي متصفح واضغط على «طباعة / حفظ كـ PDF».',
+        footerName: 'محمد توحيد الإسلام عبيد الله — معلّم القرآن الكريم واللغة العربية والدراسات الإسلامية',
+        footerNote: 'جميع المعلومات مستمدة بدقة من السيرة الذاتية الرسمية',
+        toastCopiedPhone: 'تم نسخ رقم الجوال / واتساب',
+        toastCopiedEmail: 'تم نسخ البريد الإلكتروني',
+        toastCopiedCard: 'تم نسخ بطاقة التواصل بنجاح',
+        toastDownloaded: 'تم تحميل السيرة الذاتية بنجاح',
+        toastNight: 'تم تفعيل الوضع الليلي',
+        toastDay: 'تم تفعيل الوضع النهاري'
+      },
+
+      bn: {
+        dir: 'ltr',
+        fileSuffix: 'Bengali',
+        pageTitle: 'মুহাম্মদ তাওহীদুল ইসলাম উবাইদুল্লাহ — একাডেমিক ও প্রফেশনাল পোর্টফোলিও',
+        navBrandName: 'মুহাম্মদ তাওহীদুল ইসলাম',
+        navBrandSub: 'কুরআন ও ইসলামি শিক্ষা শিক্ষক',
+        navAbout: 'পরিচিতি',
+        navAwards: 'অর্জনসমূহ',
+        navCurriculum: 'পাঠদান পদ্ধতি',
+        navExperience: 'অভিজ্ঞতা',
+        navEducation: 'শিক্ষাগত যোগ্যতা',
+        navContact: 'যোগাযোগ',
+        btnPrint: 'প্রিন্ট',
+        btnDownloadLabel: 'CV ডাউনলোড',
+        heroBadge: 'অধ্যয়নরত — শরিয়াহ ও আইন অনুষদ, আল-আজহার বিশ্ববিদ্যালয়',
+        heroName: 'মুহাম্মদ তাওহীদুল ইসলাম উবাইদুল্লাহ',
+        heroTitle: 'পবিত্র কুরআন, আরবি ভাষা ও ইসলামি শিক্ষার শিক্ষক',
+        heroSummary: '২০২২ সালে ২৫তম দুবাই আন্তর্জাতিক পবিত্র কুরআন প্রতিযোগিতায় বিশ্বব্যাপী ১০ম স্থান অর্জনকারী এবং কুয়েত ও জর্ডান আন্তর্জাতিক কুরআন প্রতিযোগিতার অংশগ্রহণকারী। বাংলাদেশে ১৫ বছরের কুরআন, তাফসির, হাদিস ও আকিদা অধ্যয়নের পাশাপাশি শিক্ষকতা, ইমামতি, শরিয়াহ সম্পাদনা ও অনুবাদে সমৃদ্ধ অভিজ্ঞতা।',
+        ctaDownload: 'CV ডাউনলোড (বাংলা / আরবি / EN)',
+        ctaWhatsapp: 'হোয়াটসঅ্যাপে যোগাযোগ',
+        ctaEmail: 'ইমেইল পাঠান',
+        ctaCopy: 'যোগাযোগ তথ্য কপি',
+        crestTitle: 'দুবাই আন্তর্জাতিক কুরআন পুরস্কার',
+        crestValue: 'বিশ্বব্যাপী ১০ম স্থান — ২০২২',
+        crestSub: '২৫তম আসর • দুবাই সরকার',
+        crestOrigin: 'কুমিল্লা, বাংলাদেশ',
+        crestAzhar: 'আল-আজহার বিশ্ববিদ্যালয়',
+        stats: [
+          { num: '১৫+', label: 'বছরের কুরআন ও ইসলামি জ্ঞানচর্চা', icon: 'book-marked' },
+          { num: '১২', label: 'বছর তারাবিহ ইমামতি (মহাখালী DOHS)', icon: 'moon-star' },
+          { num: '৯টি', label: 'আন্তর্জাতিক, জাতীয় ও বোর্ড মেধাতালিকা অর্জন', icon: 'trophy' },
+          { num: '৪টি', label: 'ভাষায় দক্ষতা ও ৩টি অনুবাদ জুটি', icon: 'globe' }
+        ],
+        aboutKicker: 'সংক্ষিপ্ত পরিচিতি',
+        aboutHeading: 'একাডেমিক প্রোফাইল ও শিক্ষাদর্শন',
+        aboutP1: '২০২২ সালে ২৫তম দুবাই আন্তর্জাতিক পবিত্র কুরআন প্রতিযোগিতায় ১০ম স্থান অর্জন করেছি এবং একই বছর কুয়েত আন্তর্জাতিক হিফজুল কুরআন পুরস্কারে অংশগ্রহণ করেছি। এর আগে ২০১২ সালে জর্ডানে অনুষ্ঠিত হাশেমাইট কিংডম অব জর্ডান আন্তর্জাতিক কুরআন প্রতিযোগিতায় অংশগ্রহণ করেছি।',
+        aboutP2: 'বাংলাদেশে টানা পনেরো বছর পবিত্র কুরআন, তাফসির, হাদিস ও আকিদা অধ্যয়ন করেছি এবং ইসলামি ফিকহ গবেষণা ও শরিয়াহ বিষয়ে দুই বছরের উচ্চতর কোর্স সম্পন্ন করেছি। বর্তমানে মিসরের ঐতিহ্যবাহী আল-আজহার বিশ্ববিদ্যালয়ের শরিয়াহ ও আইন অনুষদের ইসলামি শরিয়াহ বিভাগে স্নাতক (লিসান্স) পর্যায়ে অধ্যয়নরত আছি।',
+        pillar1Title: 'সহজবোধ্য পদ্ধতিতে কুরআন শিক্ষাদান',
+        pillar1Desc: 'কঠিন ব্যাকরণিক জটিলতা ছাড়াই অত্যন্ত সহজ ও কার্যকর পদ্ধতিতে কুরআন তিলাওয়াত, তাজবিদ ও হিফজ শেখানোর দক্ষতা।',
+        pillar2Title: 'বহুভাষিক লেখালেখি ও অনুবাদ',
+        pillar2Desc: 'আরবি, উর্দু এবং ইংরেজি থেকে প্রাঞ্জল ও নির্ভরযোগ্য বাংলায় অনুবাদ ও লেখালেখির বাস্তব অভিজ্ঞতা।',
+        pillar3Title: 'ফিকহ গবেষণা ও শরিয়াহ সম্পাদনা',
+        pillar3Desc: 'ইসলামি ফিকহ গবেষণা ও শরিয়াহ সমাধানে ২ বছরের বিশেষজ্ঞ প্রশিক্ষণ এবং শাইখ আরশাদ মাদানি সেন্টারে শরিয়াহ সম্পাদক হিসেবে কাজ।',
+        awardsKicker: 'সম্মাননা ও সাফল্য',
+        awardsHeading: 'আন্তর্জাতিক, জাতীয় ও একাডেমিক অর্জনসমূহ',
+        awardFilters: [
+          { id: 'all', label: 'সবগুলো (৯)' },
+          { id: 'international', label: 'আন্তর্জাতিক (৩)' },
+          { id: 'national', label: 'জাতীয় কুরআন (২)' },
+          { id: 'academic', label: 'বোর্ড মেধাতালিকা (৪)' }
+        ],
+        awards: [
+          { category: 'international', rank: '১০ম স্থান', title: 'দুবাই আন্তর্জাতিক পবিত্র কুরআন পুরস্কার', org: 'দুবাই সরকার (২৫তম আসর)', date: 'এপ্রিল ২০২২', featured: true, badge: 'আন্তর্জাতিক' },
+          { category: 'international', rank: 'অংশগ্রহণকারী', title: 'কুয়েত আন্তর্জাতিক কুরআন পুরস্কার', org: 'কুয়েত সরকার', date: 'অক্টোবর ২০২২', featured: true, badge: 'আন্তর্জাতিক' },
+          { category: 'international', rank: 'অংশগ্রহণকারী', title: 'জর্ডান আন্তর্জাতিক পবিত্র কুরআন প্রতিযোগিতা', org: 'জর্ডান সরকার', date: 'এপ্রিল ২০১২', featured: true, badge: 'আন্তর্জাতিক' },
+          { category: 'national', rank: '১ম স্থান', title: 'হুফফাজুল কুরআন ফাউন্ডেশন প্রতিযোগিতা', org: 'হিফজ বোর্ড বাংলাদেশ', date: 'জানুয়ারি ২০০৯', featured: false, badge: 'জাতীয়' },
+          { category: 'national', rank: '৮ম স্থান', title: 'পিএইচপি কুরআনের আলো প্রতিযোগিতা', org: 'PHP গ্রুপ বাংলাদেশ', date: 'মার্চ ২০১০', featured: false, badge: 'জাতীয়' },
+          { category: 'academic', rank: 'মুমতাজ (বিশেষ কৃতিত্ব)', title: 'তাকমিল (দাওরায়ে হাদিস)', org: 'আল-হাইআতুল উলয়া লিল-জামিআতিল কওমিয়া বাংলাদেশ', date: 'কওমি মাদ্রাসা শিক্ষা বোর্ড', featured: false, badge: 'একাডেমিক' },
+          { category: 'academic', rank: '২৫তম স্থান', title: 'ফযীলত মারহালা', org: 'বেফাকুল মাদারিসিল আরাবিয়া বাংলাদেশ', date: 'জাতীয় মেধাতালিকা', featured: false, badge: 'একাডেমিক' },
+          { category: 'academic', rank: '৩৭তম স্থান', title: 'সানাবিয়া উলয়া মারহালা', org: 'বেফাকুল মাদারিসিল আরাবিয়া বাংলাদেশ', date: 'জাতীয় মেধাতালিকা', featured: false, badge: 'একাডেমিক' },
+          { category: 'academic', rank: '৪০তম স্থান', title: 'মুতাওয়াসসিতাহ মারহালা', org: 'বেফাকুল মাদারিসিল আরাবিয়া বাংলাদেশ', date: 'জাতীয় মেধাতালিকা', featured: false, badge: 'একাডেমিক' }
+        ],
+        curriculumKicker: 'পাঠদান কাঠামো — আল-মানহাল ইসলামিক ইনস্টিটিউট (AII)',
+        curriculumHeading: 'তিন স্তরের সুশৃঙ্খল কুরআন শিক্ষাক্রম',
+        curriculumLevels: [
+          {
+            id: 0,
+            tag: 'স্তর ০১',
+            title: 'কায়দা নূরানিয়া ও আরবি বর্ণমালা',
+            subtitle: 'কুরআন পড়ার জন্য মৌলিক আরবি হরফ ও শব্দ শেখা',
+            description: 'নতুন শিক্ষার্থীদের জন্য শুদ্ধ মাখরাজে আরবি হরফ উচ্চারণ এবং শব্দ গঠনের ভিত্তিমূলক স্তর, যাতে তারা আত্মবিশ্বাসের সাথে কুরআন পাঠ শুরু করতে পারে।',
+            highlights: ['শুদ্ধ মাখরাজে আরবি বর্ণমালা অনুশীলন', 'ধাপে ধাপে কুরআনিক শব্দ ও বাক্য পঠন', 'জটিলতাহীন ও আনন্দদায়ক প্রাথমিক পাঠদান']
+          },
+          {
+            id: 1,
+            tag: 'স্তর ০২',
+            title: 'তাজবিদসহ শুদ্ধ কুরআন শিক্ষা',
+            subtitle: 'তাজবিদের নিয়মাবলীসহ পবিত্র কুরআন তিলাওয়াত',
+            description: 'অপ্রয়োজনীয় জটিলতা এড়িয়ে সহজ পদ্ধতিতে তাজবিদের নিয়মকানুন শেখানো এবং সরাসরি তিলাওয়াতের মাধ্যমে উচ্চারণ ও সুরের মানোন্নয়ন।',
+            highlights: ['তাজবিদের মৌলিক কায়দার বাস্তব প্রয়োগ', 'তিলাওয়াত সংশোধন ও শুদ্ধ উচ্চারণ চর্চা', 'সহজ ভাষায় নিয়মাবলীর ব্যাখ্যা']
+          },
+          {
+            id: 2,
+            tag: 'স্তর ০৩',
+            title: 'হিফজুল কুরআন ও মৌলিক ইসলামি শিক্ষা',
+            subtitle: 'তাজবিদসহ কুরআন মুখস্থকরণ ও মৌলিক দ্বীনি জ্ঞান',
+            description: 'শুদ্ধ তাজবিদ বজায় রেখে পবিত্র কুরআন হিফজ করার পাশাপাশি দৈনন্দিন জীবনের প্রয়োজনীয় ইসলামি আকিদা, ইবাদত ও আদব-আখলাক শিক্ষাদান।',
+            highlights: ['তাজবিদসম্মত পরিকল্পিত হিফজ ও রিভিশন', 'মৌলিক ইসলাম (আকিদা, ইবাদত ও আদব) শিক্ষা', 'প্রতিটি শিক্ষার্থীর অগ্রগতির নিবিড় তদারকি']
+          }
+        ],
+        expKicker: 'কর্মজীবন ও দ্বীনি খেদমত',
+        expHeading: 'পেশাগত অভিজ্ঞতা',
+        expFilters: [
+          { id: 'all', label: 'সবগুলো (৬)' },
+          { id: 'teaching', label: 'শিক্ষকতা (৩)' },
+          { id: 'imamate', label: 'ইমামতি ও খুতবা (২)' },
+          { id: 'editorial', label: 'সম্পাদনা (১)' }
+        ],
+        experiences: [
+          { category: 'teaching', role: 'শিক্ষক (তিনটি স্তর)', org: 'আল-মানহাল ইসলামিক ইনস্টিটিউট (AII)', duration: '৪ বছর', period: 'মার্চ ২০২১ – মে ২০২৫', desc: 'কায়দা নূরানিয়া, তাজবিদসহ কুরআন শিক্ষা এবং হিফজ ও মৌলিক ইসলামি শিক্ষা—এই তিনটি স্তরে নিয়মিত পাঠদান।' },
+          { category: 'imamate', role: 'তারাবিহ সালাতের ইমাম', org: 'মহাখালী DOHS, ঢাকা', duration: '১২ বছর', period: 'মে ২০১৩ – এপ্রিল ২০২৫', desc: 'দীর্ঘ বারো বছর ধরে মহাখালী DOHS-এ নিয়মিত খতম তারাবিহ সালাতের ইমামতি।' },
+          { category: 'imamate', role: 'সাবেক ইমাম ও খতিব', org: 'মানিকনগর জামে মসজিদ, ঢাকা', duration: '৪ বছর', period: 'ঢাকা, বাংলাদেশ', desc: 'পাঁচ ওয়াক্ত সালাতের ইমামতি, জুমার খুতবা প্রদান এবং মসজিদভিত্তিক দ্বীনি তালিম পরিচালনা।' },
+          { category: 'teaching', role: 'শিক্ষক', org: 'তালিমুল ইসলাম ইন্টারন্যাশনাল মাদ্রাসা', duration: '৩ বছর', period: 'আন্তর্জাতিক মাদ্রাসা', desc: 'তিন বছর ধরে আন্তর্জাতিক মানের শিক্ষাপরিবেশে কুরআন ও ইসলামি শিক্ষা পাঠদান।' },
+          { category: 'teaching', role: 'শিক্ষক', org: 'মাদিনাতুল উলুম ইসলামিয়া মাদ্রাসা', duration: 'শিক্ষকতা', period: 'বাংলাদেশ', desc: 'কুরআন ও ইসলামি শিক্ষার পাঠদান এবং শিক্ষার্থীদের নৈতিক ও একাডেমিক দিকনির্দেশনা।' },
+          { category: 'editorial', role: 'শরিয়াহ সম্পাদক', org: 'শাইখ আরশাদ মাদানি সেন্টার', duration: 'সম্পাদনা ও গবেষণা', period: 'বাংলাদেশ', desc: 'ইসলামি ও শরিয়াহ বিষয়ক প্রবন্ধ, গবেষণা ও প্রকাশনা সম্পাদনা এবং তথ্যগত মান যাচাই।' }
+        ],
+        eduKicker: 'উচ্চশিক্ষা ও ইসলামি জ্ঞানার্জন',
+        eduHeading: 'শিক্ষাগত যোগ্যতা',
+        education: [
+          { period: 'বর্তমান (অধ্যয়নরত)', degree: 'স্নাতক (লিসান্স) — শরিয়াহ ও আইন অনুষদ', field: 'ইসলামি শরিয়াহ বিভাগ', inst: 'আল-আজহার বিশ্ববিদ্যালয়, মিসর', desc: 'বিশ্বখ্যাত আল-আজহার বিশ্ববিদ্যালয়ে ইসলামি শরিয়াহ ও আইনে উচ্চতর স্নাতক অধ্যয়ন।', current: true },
+          { period: 'জানুয়ারি ২০২০ – ডিসেম্বর ২০২২', degree: 'ইসলামি ফিকহ উচ্চতর কোর্স (২ বছর)', field: 'ফিকহ গবেষণা ও শরিয়াহ সমাধান', inst: 'দারুল ফিকর ওয়াল ইরশাদ', desc: 'ফিকহি গবেষণা ও সমসাময়িক শরিয়াহ সমাধানের ওপর দুই বছর মেয়াদী পূর্ণাঙ্গ বিশেষজ্ঞ কোর্স সম্পন্ন।', current: false },
+          { period: 'জানুয়ারি ২০১৫ – অক্টোবর ২০২০', degree: 'ইসলামি স্টাডিজ (৬ বছর)', field: 'ইসলামি ফিকহ, হাদিস ও তাফসির', inst: 'আল-জামিআহ আশ-শারিয়্যাহ মালিবাগ, ঢাকা', desc: 'ইসলামি ফিকহ, হাদিস ও তাফসির বিষয়ে ছয় বছর মেয়াদী গভীর একাডেমিক শিক্ষা সম্পন্ন।', current: false },
+          { period: 'জানুয়ারি ২০১১ – ডিসেম্বর ২০১৪', degree: 'ভাষা শিক্ষা (৪ বছর)', field: 'আরবি, উর্দু ও ফারসি ভাষা', inst: 'আল-জামিআহ আর-রাব্বানিয়্যাহ আল-আরাবিয়্যাহ, ঢাকা', desc: 'আরবি, উর্দু ও ফারসি ভাষার ব্যাকরণ ও সাহিত্যে চার বছরের সুসংগঠিত শিক্ষা সম্পন্ন।', current: false }
+        ],
+        langKicker: 'ভাষাগত দক্ষতা ও অনুবাদ',
+        langHeading: 'ভাষা ও অনুবাদ দক্ষতা',
+        languages: [
+          { name: 'বাংলা', level: 'মাতৃভাষা', pct: 100, note: 'লেখালেখি, সম্পাদনা ও অনুবাদে পূর্ণ দক্ষতা' },
+          { name: 'আরবি', level: 'উচ্চতর একাডেমিক দক্ষতা', pct: 95, note: 'আল-আজহারে অধ্যয়ন, পাঠদান ও অনুবাদ' },
+          { name: 'ইংরেজি', level: 'পেশাগত দক্ষতা', pct: 85, note: 'আন্তর্জাতিক যোগাযোগ ও বাংলায় অনুবাদ' },
+          { name: 'উর্দু', level: 'একাডেমিক ও সাহিত্যিক দক্ষতা', pct: 90, note: '৪ বছরের প্রাতিষ্ঠানিক অধ্যয়ন ও বাংলা অনুবাদ (সাথে ফারসি অধ্যয়ন)' }
+        ],
+        transBadge: 'লেখক ও অনুবাদক',
+        transTitle: 'অনুবাদ জুটিসমূহ',
+        transDesc: 'ইসলামি, একাডেমিক ও সাহিত্যিক রচনার নির্ভরযোগ্য ও প্রাঞ্জল অনুবাদ।',
+        translationPairs: [
+          { from: 'আরবি', to: 'বাংলা', tag: 'কুরআন, ফিকহ ও শরিয়াহ সাহিত্য' },
+          { from: 'উর্দু', to: 'বাংলা', tag: 'ইসলামি গবেষণা ও গ্রন্থ' },
+          { from: 'ইংরেজি', to: 'বাংলা', tag: 'প্রবন্ধ ও শিক্ষামূলক কন্টেন্ট' }
+        ],
+        contactKicker: 'ব্যক্তিগত তথ্য ও যোগাযোগ',
+        contactHeading: 'ব্যক্তিগত বিবরণ ও সরাসরি যোগাযোগ',
+        personalCardTitle: 'অফিশিয়াল পরিচিতি কার্ড',
+        toggleHideFamily: 'পারিবারিক তথ্য লুকান',
+        toggleShowFamily: 'পারিবারিক তথ্য দেখান',
+        personalFields: [
+          { label: 'পূর্ণ নাম', value: 'মুহাম্মদ তাওহীদুল ইসলাম উবাইদুল্লাহ', family: false },
+          { label: 'পিতার নাম', value: 'মুহাম্মদ দেলোয়ার হোসেন', family: true },
+          { label: 'মাতার নাম', value: 'আমেনা বেগম', family: true },
+          { label: 'জন্ম তারিখ', value: '১৫-০১-১৯৯৮', family: false },
+          { label: 'স্থায়ী ঠিকানা', value: 'মন্দুক, সোনাইমুড়ি বাজার – ৩৫৬১, বরুড়া, কুমিল্লা, বাংলাদেশ', family: false }
+        ],
+        directContactTitle: 'তাৎক্ষণিক যোগাযোগের মাধ্যম',
+        directContactDesc: 'কুরআন ও আরবি শিক্ষাদান, অনুবাদ, শরিয়াহ সম্পাদনা বা একাডেমিক সহযোগিতার জন্য সরাসরি যোগাযোগ করুন।',
+        labelPhone: 'মোবাইল / হোয়াটসঅ্যাপ',
+        labelEmail: 'ইমেইল ঠিকানা',
+        btnWaShort: 'হোয়াটসঅ্যাপ',
+        btnMailShort: 'ইমেইল',
+        mobWa: 'হোয়াটসঅ্যাপ',
+        mobMail: 'ইমেইল',
+        mobDl: 'CV ডাউনলোড',
+        modalTitle: 'সাজানো-গোছানো সিভি ডাউনলোড করুন',
+        modalSubtitle: 'পছন্দের ভাষা বেছে নিয়ে সুন্দর A4 ফরম্যাটে ডাউনলোড অথবা সরাসরি PDF সেভ করুন',
+        dlFileText: 'ডাউনলোড',
+        modalTip: 'টিপস: ডাউনলোড করা ফাইলটি যেকোনো ফোন বা কম্পিউটারে অফলাইনে খোলা যাবে এবং ভেতরের বাটন দিয়েই সরাসরি A4 PDF সেভ করা যাবে।',
+        footerName: 'মুহাম্মদ তাওহীদুল ইসলাম উবাইদুল্লাহ — পবিত্র কুরআন, আরবি ও ইসলামি শিক্ষার শিক্ষক',
+        footerNote: 'সকল তথ্য মূল সিভি থেকে সঠিকভাবে সংকলিত',
+        toastCopiedPhone: 'মোবাইল / হোয়াটসঅ্যাপ নম্বর কপি হয়েছে',
+        toastCopiedEmail: 'ইমেইল ঠিকানা কপি হয়েছে',
+        toastCopiedCard: 'যোগাযোগের তথ্য কপি করা হয়েছে',
+        toastDownloaded: 'সাজানো সিভি ডাউনলোড শুরু হয়েছে',
+        toastNight: 'নাইট মোড চালু হয়েছে',
+        toastDay: 'ডে মোড চালু হয়েছে'
+      },
+
+      en: {
+        dir: 'ltr',
+        fileSuffix: 'English',
+        pageTitle: 'Muhammad Tawhidul Islam Ubaidullah — Scholarly Portfolio',
+        navBrandName: 'M. Tawhidul Islam',
+        navBrandSub: 'Quran & Sharia Educator',
+        navAbout: 'About',
+        navAwards: 'Honors',
+        navCurriculum: 'Curriculum',
+        navExperience: 'Experience',
+        navEducation: 'Education',
+        navContact: 'Contact',
+        btnPrint: 'Print',
+        btnDownloadLabel: 'Download CV',
+        heroBadge: 'Undergraduate — Faculty of Sharia & Law, Al-Azhar University',
+        heroName: 'Muhammad Tawhidul Islam Ubaidullah',
+        heroTitle: 'Teacher of the Holy Quran, Arabic Language & Islamic Studies',
+        heroSummary: '10th Place Laureate at the 25th Dubai International Holy Quran Award (2022) and international competitor in Kuwait and Jordan. Combining 15 years of foundational Islamic scholarship in Quran, Tafsir, Hadith, and Creed with proven leadership in teaching, Imamate, Sharia editing, and multilingual translation.',
+        ctaDownload: 'Download CV (AR / BN / EN)',
+        ctaWhatsapp: 'Message on WhatsApp',
+        ctaEmail: 'Send Email',
+        ctaCopy: 'Copy Contact',
+        crestTitle: 'Dubai International Holy Quran Award',
+        crestValue: '10th Place Worldwide — 2022',
+        crestSub: '25th Session • Government of Dubai',
+        crestOrigin: 'Cumilla, Bangladesh',
+        crestAzhar: 'Al-Azhar University',
+        stats: [
+          { num: '15+', label: 'Years of Quran & Islamic Scholarship', icon: 'book-marked' },
+          { num: '12', label: 'Years as Taraweeh Imam (Mohakhali DOHS)', icon: 'moon-star' },
+          { num: '9', label: 'International, National & Board Honors', icon: 'trophy' },
+          { num: '4', label: 'Languages & 3 Translation Pairs', icon: 'globe' }
+        ],
+        aboutKicker: 'Scholarly Profile',
+        aboutHeading: 'Biography & Educational Philosophy',
+        aboutP1: 'Achieved 10th place at the 25th Dubai International Holy Quran Award in 2022, participated in the Kuwait International Prize of the Holy Quran in 2022, and represented Bangladesh at the Hashemite Kingdom of Jordan International Holy Quran Competition in 2012.',
+        aboutP2: 'Completed fifteen years of comprehensive study in the Holy Quran, Tafsir, Hadith, and Creed in Bangladesh, followed by two specialized years in Sharia studies and Islamic Fiqh research. Currently pursuing a Bachelor’s degree (Licence) in the Faculty of Sharia and Law — Department of Islamic Sharia — at Al-Azhar University.',
+        pillar1Title: 'Simplified Quran Instruction',
+        pillar1Desc: 'Teaching Quran recitation, Tajweed, and memorization through an accessible, practical approach free from unnecessary rule complexity.',
+        pillar2Title: 'Multilingual Writing & Translation',
+        pillar2Desc: 'Experienced writer and translator working from Arabic, Urdu, and English into Bengali with clarity and precision.',
+        pillar3Title: 'Fiqh Research & Sharia Editing',
+        pillar3Desc: 'Two-year specialized training in juristic research and Sharia solutions, complemented by editorial work at Sheikh Arshad Madani Center.',
+        awardsKicker: 'Distinctions & Recognition',
+        awardsHeading: 'International, National & Academic Honors',
+        awardFilters: [
+          { id: 'all', label: 'All (9)' },
+          { id: 'international', label: 'International (3)' },
+          { id: 'national', label: 'National Quran (2)' },
+          { id: 'academic', label: 'Academic Boards (4)' }
+        ],
+        awards: [
+          { category: 'international', rank: '10th Place', title: 'Dubai International Holy Quran Award', org: 'Government of Dubai (25th Session)', date: 'April 2022', featured: true, badge: 'International' },
+          { category: 'international', rank: 'Participant', title: 'Kuwait International Holy Quran Prize', org: 'Government of Kuwait', date: 'October 2022', featured: true, badge: 'International' },
+          { category: 'international', rank: 'Participant', title: 'Hashemite Kingdom of Jordan International Quran Competition', org: 'Government of Jordan', date: 'April 2012', featured: true, badge: 'International' },
+          { category: 'national', rank: '1st Place', title: 'Huffazul Quran Foundation Competition', org: 'Hifz Board of Bangladesh', date: 'January 2009', featured: false, badge: 'National' },
+          { category: 'national', rank: '8th Place', title: 'PHP Quraner Alo Competition', org: 'PHP Group Bangladesh', date: 'March 2010', featured: false, badge: 'National' },
+          { category: 'academic', rank: 'Mumtaz (Distinction)', title: 'Takmil (Dawra-e-Hadith)', org: 'Al-Haiatul Ulya Lil-Jamiatil Qawmia Bangladesh', date: 'National Board Exam', featured: false, badge: 'Academic' },
+          { category: 'academic', rank: '25th Place', title: 'Fazilat Level', org: 'Befaqul Madarisil Arabia Bangladesh', date: 'National Merit List', featured: false, badge: 'Academic' },
+          { category: 'academic', rank: '37th Place', title: 'Sanawia Ulya Level', org: 'Befaqul Madarisil Arabia Bangladesh', date: 'National Merit List', featured: false, badge: 'Academic' },
+          { category: 'academic', rank: '40th Place', title: 'Mutawassitah Level', org: 'Befaqul Madarisil Arabia Bangladesh', date: 'National Merit List', featured: false, badge: 'Academic' }
+        ],
+        curriculumKicker: 'Teaching Methodology — Al-Manhal Islamic Institute (AII)',
+        curriculumHeading: 'Three-Level Quran Curriculum',
+        curriculumLevels: [
+          {
+            id: 0,
+            tag: 'Level 01',
+            title: 'Foundations & Qaida Nooraniyah',
+            subtitle: 'Learning basic Arabic letters and words for Quran reading',
+            description: 'A structured foundational stage equipping beginners with accurate Arabic letter articulation and word-joining skills through the Qaida Nooraniyah methodology.',
+            highlights: ['Accurate Arabic pronunciation and articulation points', 'Step-by-step reading of Quranic words', 'Simplified instruction tailored for beginners']
+          },
+          {
+            id: 1,
+            tag: 'Level 02',
+            title: 'Quran Recitation with Tajweed',
+            subtitle: 'Teaching the Holy Quran with applied Tajweed rules',
+            description: 'Hands-on mastery of Quranic recitation with Tajweed rules taught clearly and practically, avoiding overwhelming technical jargon.',
+            highlights: ['Applied mastery of core Tajweed principles', 'Live recitation correction and phonetic refinement', 'Clear, accessible rule explanations']
+          },
+          {
+            id: 2,
+            tag: 'Level 03',
+            title: 'Hifz & Essential Islamic Studies',
+            subtitle: 'Memorizing the Holy Quran with Tajweed and Essential Islam',
+            description: 'A comprehensive program uniting disciplined Quran memorization with proper Tajweed alongside foundational Islamic Studies.',
+            highlights: ['Structured Hifz and revision plan with Tajweed', 'Foundational Islamic Studies (Essential Islam)', 'Consistent individual progress tracking']
+          }
+        ],
+        expKicker: 'Career & Ministry',
+        expHeading: 'Work Experience',
+        expFilters: [
+          { id: 'all', label: 'All (6)' },
+          { id: 'teaching', label: 'Teaching (3)' },
+          { id: 'imamate', label: 'Imamate & Khutbah (2)' },
+          { id: 'editorial', label: 'Sharia Editorial (1)' }
+        ],
+        experiences: [
+          { category: 'teaching', role: 'Quran & Islamic Studies Teacher', org: 'Al-Manhal Islamic Institute (AII)', duration: '4 Years', period: 'March 2021 – May 2025', desc: 'Taught across three structured levels: Qaida Nooraniyah, Quran with Tajweed, and Hifz with Essential Islamic Studies.' },
+          { category: 'imamate', role: 'Taraweeh Prayer Imam', org: 'Mohakhali DOHS, Dhaka', duration: '12 Years', period: 'May 2013 – April 2025', desc: 'Served as Taraweeh Imam leading complete Quran recitations for twelve consecutive years in Mohakhali DOHS.' },
+          { category: 'imamate', role: 'Former Imam & Khateeb', org: 'Maniknagar Jame Masjid, Dhaka', duration: '4 Years', period: 'Dhaka, Bangladesh', desc: 'Led daily congregational prayers, delivered Friday sermons, and provided community religious guidance.' },
+          { category: 'teaching', role: 'Teacher', org: 'Talimul Islam International Madrasah', duration: '3 Years', period: 'International School', desc: 'Taught Quranic sciences and Islamic Studies to students in an international educational setting for three years.' },
+          { category: 'teaching', role: 'Teacher', org: 'Madinatul Uloom Islamic Madrasah', duration: 'Faculty Role', period: 'Bangladesh', desc: 'Delivered instruction in Quranic and Islamic subjects while mentoring students academically and spiritually.' },
+          { category: 'editorial', role: 'Sharia Editor', org: 'Sheikh Arshad Madani Center', duration: 'Editorial', period: 'Bangladesh', desc: 'Reviewed and edited Sharia publications and Islamic research materials for scholarly accuracy and clarity.' }
+        ],
+        eduKicker: 'Academic Credentials',
+        eduHeading: 'Educational Qualifications',
+        education: [
+          { period: 'Present (Ongoing)', degree: 'B.A. (Licence) in Sharia & Law', field: 'Department of Islamic Sharia', inst: 'Al-Azhar University, Egypt', desc: 'Pursuing undergraduate studies in Islamic Sharia and Law at Al-Azhar University.', current: true },
+          { period: 'Jan 2020 – Dec 2022', degree: '2-Year Specialized Fiqh Program', field: 'Fiqh Research & Sharia Solutions', inst: 'Darul Fikr wal Irshad', desc: 'Completed a full two-year specialization in Islamic juristic research and contemporary Sharia solutions.', current: false },
+          { period: 'Jan 2015 – Oct 2020', degree: '6-Year Islamic Studies Program', field: 'Islamic Fiqh, Hadith & Tafsir', inst: 'Al-Jamiah Ash-Shariyyah Malibagh, Dhaka', desc: 'Completed six years of rigorous training in Islamic jurisprudence, Hadith sciences, and Quranic exegesis.', current: false },
+          { period: 'Jan 2011 – Dec 2014', degree: '4-Year Classical Languages Program', field: 'Arabic, Urdu & Persian Languages', inst: 'Al-Jamiah Ar-Rabbaniyyah Al-Arabiyyah, Dhaka', desc: 'Completed four years of intensive study in Arabic, Urdu, and Persian language and literature.', current: false }
+        ],
+        langKicker: 'Linguistic Capabilities',
+        langHeading: 'Languages & Translation Matrix',
+        languages: [
+          { name: 'Bengali', level: 'Native Language', pct: 100, note: 'Full mastery in writing, editing, and translation' },
+          { name: 'Arabic', level: 'Academic & Scholarly Fluency', pct: 95, note: 'Language of study at Al-Azhar, teaching, and translation' },
+          { name: 'English', level: 'Professional Fluency', pct: 85, note: 'International communication and English-to-Bengali translation' },
+          { name: 'Urdu', level: 'Scholarly & Literary Fluency', pct: 90, note: '4 years of formal study & Urdu-to-Bengali translation (plus Persian study)' }
+        ],
+        transBadge: 'Writer & Translator',
+        transTitle: 'Translation Language Pairs',
+        transDesc: 'Accurate, fluent translation of Islamic, academic, and educational texts into Bengali.',
+        translationPairs: [
+          { from: 'Arabic', to: 'Bengali', tag: 'Sharia, Quranic & Literary Texts' },
+          { from: 'Urdu', to: 'Bengali', tag: 'Islamic Research & Books' },
+          { from: 'English', to: 'Bengali', tag: 'Articles & Educational Content' }
+        ],
+        contactKicker: 'Official Details & Inquiries',
+        contactHeading: 'Personal Dossier & Direct Contact',
+        personalCardTitle: 'Official Personal Details',
+        toggleHideFamily: 'Hide Family Details',
+        toggleShowFamily: 'Show Family Details',
+        personalFields: [
+          { label: 'Full Name', value: 'Muhammad Tawhidul Islam Ubaidullah', family: false },
+          { label: 'Father’s Name', value: 'Muhammad Delwar Hossain', family: true },
+          { label: 'Mother’s Name', value: 'Amena Begum', family: true },
+          { label: 'Date of Birth', value: '15-01-1998', family: false },
+          { label: 'Address', value: 'Monduk, Sonaimuri Bazar – 3561, Barura, Cumilla, Bangladesh', family: false }
+        ],
+        directContactTitle: 'Direct Contact Channels',
+        directContactDesc: 'Available for Quran & Arabic teaching, translation, Sharia editing, and academic collaboration.',
+        labelPhone: 'Mobile / WhatsApp',
+        labelEmail: 'Email Address',
+        btnWaShort: 'WhatsApp',
+        btnMailShort: 'Email',
+        mobWa: 'WhatsApp',
+        mobMail: 'Email',
+        mobDl: 'Download CV',
+        modalTitle: 'Download Formatted CV',
+        modalSubtitle: 'Choose your preferred language to download an A4 print-ready CV or save directly as PDF',
+        dlFileText: 'Download',
+        modalTip: 'Tip: The downloaded file works offline on any phone or computer and includes a built-in button to save cleanly as an A4 PDF.',
+        footerName: 'Muhammad Tawhidul Islam Ubaidullah — Teacher of Quran, Arabic & Islamic Studies',
+        footerNote: 'All credentials verified directly from the official CV',
+        toastCopiedPhone: 'Phone / WhatsApp number copied',
+        toastCopiedEmail: 'Email address copied',
+        toastCopiedCard: 'Contact card copied to clipboard',
+        toastDownloaded: 'Formatted CV download started',
+        toastNight: 'Night mode enabled',
+        toastDay: 'Day mode enabled'
+      }
+    };
+
+    const state = {
+      lang: 'ar',
+      theme: 'qatar',
+      mode: 'light',
+      awardFilter: 'all',
+      expFilter: 'all',
+      curriculumLevel: 0,
+      showFamilyDetails: true
+    };
+
+    try {
+      const savedTheme = localStorage.getItem('ti_theme');
+      const savedMode = localStorage.getItem('ti_mode');
+      if (savedTheme && THEME_META[savedTheme]) state.theme = savedTheme;
+      if (savedMode === 'light' || savedMode === 'dark') state.mode = savedMode;
+    } catch (e) {}
+
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2200);
+    }
+
+    function applyThemeAndMode() {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      document.documentElement.setAttribute('data-mode', state.mode);
+      document.querySelectorAll('.swatch-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.themePick === state.theme);
+      });
+      document.getElementById('mode-icon-wrap').innerHTML =
+        `<i data-lucide="${state.mode === 'dark' ? 'sun' : 'moon'}" class="w-4 h-4"></i>`;
+      try {
+        localStorage.setItem('ti_theme', state.theme);
+        localStorage.setItem('ti_mode', state.mode);
+      } catch (e) {}
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function copyText(text, feedbackMessage) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(feedbackMessage)).catch(() => fallbackCopy(text, feedbackMessage));
+      } else {
+        fallbackCopy(text, feedbackMessage);
+      }
+    }
+
+    function fallbackCopy(text, feedbackMessage) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast(feedbackMessage);
+    }
+
+    function buildStandaloneCV(langCode) {
+      const d = DATA[langCode];
+      const brandHex = THEME_META[state.theme].hex;
+      const fontImport = langCode === 'ar'
+        ? "https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Noto+Kufi+Arabic:wght@600;700&display=swap"
+        : langCode === 'bn'
+        ? "https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap"
+        : "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap";
+      const bodyFont = langCode === 'ar'
+        ? "'Cairo', 'Noto Kufi Arabic', sans-serif"
+        : langCode === 'bn'
+        ? "'Hind Siliguri', sans-serif"
+        : "'Inter', system-ui, sans-serif";
+      const printBtnLabel = langCode === 'ar' ? 'طباعة / حفظ كـ PDF' : langCode === 'bn' ? 'প্রিন্ট / PDF সেভ করুন' : 'Print / Save as PDF';
+
+      return `<!DOCTYPE html>
+<html lang="${langCode}" dir="${d.dir}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${d.heroName} — CV</title>
+  <link href="${fontImport}" rel="stylesheet" />
+  <style>
+    @page { size: A4; margin: 14mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: ${bodyFont}; background: #FAF8F4; color: #1A1D24; font-size: ${langCode === 'ar' ? '14.5px' : '13.5px'}; line-height: 1.65; padding: 20px; }
+    .toolbar { max-width: 820px; margin: 0 auto 14px; display: flex; justify-content: flex-end; }
+    .print-btn { background: ${brandHex}; color: #fff; border: none; padding: 9px 18px; border-radius: 8px; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .sheet { max-width: 820px; margin: 0 auto; background: #fff; border: 1px solid #E5E0D6; padding: 36px 40px; }
+    .header { background: ${brandHex}; color: #fff; padding: 24px 28px; border-radius: 10px; margin-bottom: 22px; }
+    .name { font-size: 25px; font-weight: 700; line-height: 1.25; }
+    .subtitle { font-size: 15px; color: #E8C97E; font-weight: 600; margin-top: 4px; }
+    .meta { margin-top: 10px; font-size: 12.5px; color: rgba(255,255,255,0.86); display: flex; flex-wrap: wrap; gap: 14px; }
+    h2 { font-size: 16px; color: ${brandHex}; border-bottom: 2px solid #C9A24D; padding-bottom: 4px; margin: 18px 0 10px; }
+    p { text-align: justify; margin-bottom: 8px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+    .item { margin-bottom: 10px; break-inside: avoid; }
+    .item-head { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; color: ${brandHex}; }
+    .item-org { color: #8C661A; font-size: 12.5px; font-weight: 600; }
+    .item-date { color: #5F6675; font-size: 12px; font-weight: 500; white-space: nowrap; }
+    .item-desc { color: #3A3F4B; font-size: 12.5px; margin-top: 2px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 13px; }
+    td { padding: 6px 8px; border-bottom: 1px solid #EFECE4; }
+    td.lbl { width: 32%; font-weight: 700; color: #5F6675; }
+    ul { padding-inline-start: 18px; }
+    li { margin-bottom: 4px; }
+    @media (max-width: 640px) { body { padding: 10px; } .sheet { padding: 18px; } .grid-2 { grid-template-columns: 1fr; } }
+    @media print { body { background: #fff; padding: 0; } .toolbar { display: none; } .sheet { border: none; padding: 0; max-width: 100%; } .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+  </style>
+</head>
+<body>
+  <div class="toolbar"><button class="print-btn" onclick="window.print()">${printBtnLabel}</button></div>
+  <div class="sheet">
+    <div class="header">
+      <div class="name">${d.heroName}</div>
+      <div class="subtitle">${d.heroTitle}</div>
+      <div class="meta">
+        <span>${d.heroBadge}</span>
+        <span dir="ltr">+201556939098</span>
+        <span dir="ltr">mdtawhidulislamubaidullah1043@gmail.com</span>
+      </div>
+    </div>
+    <h2>${d.aboutHeading}</h2>
+    <p>${d.aboutP1}</p>
+    <p>${d.aboutP2}</p>
+    <h2>${d.awardsHeading}</h2>
+    <div class="grid-2">
+      ${d.awards.map(a => `<div class="item"><div class="item-head"><span>${a.rank} — ${a.title}</span></div><div class="item-org">${a.org} • ${a.date}</div></div>`).join('')}
+    </div>
+    <h2>${d.expHeading}</h2>
+    ${d.experiences.map(e => `<div class="item"><div class="item-head"><span>${e.role} — <span class="item-org">${e.org}</span></span><span class="item-date">${e.period} (${e.duration})</span></div><div class="item-desc">${e.desc}</div></div>`).join('')}
+    <h2>${d.eduHeading}</h2>
+    ${d.education.map(ed => `<div class="item"><div class="item-head"><span>${ed.degree} (${ed.field})</span><span class="item-date">${ed.period}</span></div><div class="item-org">${ed.inst}</div><div class="item-desc">${ed.desc}</div></div>`).join('')}
+    <h2>${d.langHeading}</h2>
+    <ul>
+      ${d.languages.map(l => `<li><strong>${l.name}</strong> (${l.level}) — ${l.note}</li>`).join('')}
+      <li><strong>${d.transBadge}:</strong> ${d.translationPairs.map(p => `${p.from} → ${p.to}`).join(' • ')}</li>
+    </ul>
+    <h2>${d.personalCardTitle}</h2>
+    <table>
+      ${d.personalFields.map(f => `<tr><td class="lbl">${f.label}</td><td>${f.value}</td></tr>`).join('')}
+    </table>
+  </div>
+<div style="text-align:center;padding:22px 16px;font-family:sans-serif;font-size:14px;opacity:.85">Design by <a href="https://share.google/hZ7Np3weIMCv2amFj" target="_blank" rel="noopener" style="color:#15803d;font-weight:700;text-decoration:none">Inzamul Haque</a></div></body>
+</html>`;
+    }
+
+    function openModal() {
+      const m = document.getElementById('download-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeModal() {
+      const m = document.getElementById('download-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function downloadFormattedCV(langCode) {
+      const html = buildStandaloneCV(langCode);
+      const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `CV_Muhammad_Tawhidul_Islam_${DATA[langCode].fileSuffix}.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      closeModal();
+      showToast(DATA[state.lang].toastDownloaded);
+    }
+
+    function printInLanguage(langCode) {
+      closeModal();
+      if (state.lang !== langCode) {
+        state.lang = langCode;
+        renderAll();
+      }
+      setTimeout(() => window.print(), 180);
+    }
+
+    function renderAll() {
+      const t = DATA[state.lang];
+      document.documentElement.lang = state.lang;
+      document.documentElement.dir = t.dir;
+      document.title = t.pageTitle;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const isActive = btn.dataset.lang === state.lang;
+        btn.className = 'lang-btn px-2 py-1 text-xs font-semibold rounded-md transition-all ' +
+          (btn.dataset.lang === 'ar' ? 'font-arabic ' : btn.dataset.lang === 'bn' ? 'font-bengali ' : 'font-latin ') +
+          (isActive ? 'btn-brand shadow-sm' : 'text-muted hover:text-main');
+      });
+
+      document.getElementById('nav-brand-name').textContent = t.navBrandName;
+      document.getElementById('nav-brand-sub').textContent = t.navBrandSub;
+      document.getElementById('nav-about').textContent = t.navAbout;
+      document.getElementById('nav-awards').textContent = t.navAwards;
+      document.getElementById('nav-curriculum').textContent = t.navCurriculum;
+      document.getElementById('nav-experience').textContent = t.navExperience;
+      document.getElementById('nav-education').textContent = t.navEducation;
+      document.getElementById('nav-contact').textContent = t.navContact;
+      document.getElementById('btn-print-label').textContent = t.btnPrint;
+      document.getElementById('btn-download-label').textContent = t.btnDownloadLabel;
+      document.getElementById('cta-download').textContent = t.ctaDownload;
+      document.getElementById('mob-wa').textContent = t.mobWa;
+      document.getElementById('mob-mail').textContent = t.mobMail;
+      document.getElementById('mob-dl').textContent = t.mobDl;
+      document.getElementById('modal-title').textContent = t.modalTitle;
+      document.getElementById('modal-subtitle').textContent = t.modalSubtitle;
+      document.getElementById('modal-tip').textContent = t.modalTip;
+      document.querySelectorAll('.dl-file-text').forEach(el => { el.textContent = t.dlFileText; });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        if (t[link.dataset.key]) link.textContent = t[link.dataset.key];
+      });
+
+      document.getElementById('hero-badge').textContent = t.heroBadge;
+      document.getElementById('hero-name').textContent = t.heroName;
+      document.getElementById('hero-title').textContent = t.heroTitle;
+      document.getElementById('hero-summary').textContent = t.heroSummary;
+      document.getElementById('cta-whatsapp').textContent = t.ctaWhatsapp;
+      document.getElementById('cta-email').textContent = t.ctaEmail;
+      document.getElementById('cta-copy').textContent = t.ctaCopy;
+      document.getElementById('crest-highlight-title').textContent = t.crestTitle;
+      document.getElementById('crest-highlight-value').textContent = t.crestValue;
+      document.getElementById('crest-highlight-sub').textContent = t.crestSub;
+      document.getElementById('crest-origin').textContent = t.crestOrigin;
+      document.getElementById('crest-azhar').textContent = t.crestAzhar;
+
+      document.getElementById('about-kicker').textContent = t.aboutKicker;
+      document.getElementById('about-heading').textContent = t.aboutHeading;
+      document.getElementById('about-p1').textContent = t.aboutP1;
+      document.getElementById('about-p2').textContent = t.aboutP2;
+      document.getElementById('pillar1-title').textContent = t.pillar1Title;
+      document.getElementById('pillar1-desc').textContent = t.pillar1Desc;
+      document.getElementById('pillar2-title').textContent = t.pillar2Title;
+      document.getElementById('pillar2-desc').textContent = t.pillar2Desc;
+      document.getElementById('pillar3-title').textContent = t.pillar3Title;
+      document.getElementById('pillar3-desc').textContent = t.pillar3Desc;
+
+      document.getElementById('awards-kicker').textContent = t.awardsKicker;
+      document.getElementById('awards-heading').textContent = t.awardsHeading;
+      document.getElementById('curriculum-kicker').textContent = t.curriculumKicker;
+      document.getElementById('curriculum-heading').textContent = t.curriculumHeading;
+      document.getElementById('exp-kicker').textContent = t.expKicker;
+      document.getElementById('exp-heading').textContent = t.expHeading;
+      document.getElementById('edu-kicker').textContent = t.eduKicker;
+      document.getElementById('edu-heading').textContent = t.eduHeading;
+      document.getElementById('lang-kicker').textContent = t.langKicker;
+      document.getElementById('lang-heading').textContent = t.langHeading;
+      document.getElementById('trans-badge').textContent = t.transBadge;
+      document.getElementById('trans-title').textContent = t.transTitle;
+      document.getElementById('trans-desc').textContent = t.transDesc;
+
+      document.getElementById('contact-kicker').textContent = t.contactKicker;
+      document.getElementById('contact-heading').textContent = t.contactHeading;
+      document.getElementById('personal-card-title').querySelector('span').textContent = t.personalCardTitle;
+      document.getElementById('direct-contact-title').textContent = t.directContactTitle;
+      document.getElementById('direct-contact-desc').textContent = t.directContactDesc;
+      document.getElementById('label-phone').textContent = t.labelPhone;
+      document.getElementById('label-email').textContent = t.labelEmail;
+      document.getElementById('btn-wa-short').textContent = t.btnWaShort;
+      document.getElementById('btn-mail-short').textContent = t.btnMailShort;
+      document.getElementById('footer-name').textContent = t.footerName;
+      document.getElementById('footer-note').textContent = t.footerNote;
+
+      renderStats();
+      renderAwards();
+      renderCurriculum();
+      renderExperience();
+      renderEducation();
+      renderLanguages();
+      renderPersonalDetails();
+      applyThemeAndMode();
+    }
+
+    function renderStats() {
+      const t = DATA[state.lang];
+      document.getElementById('stats-grid').innerHTML = t.stats.map(s => `
+        <div class="bg-black/20 border border-white/12 rounded-2xl p-4 flex items-start gap-3">
+          <div class="w-9 h-9 rounded-lg bg-[#C9A24D]/20 text-[#E8C97E] flex items-center justify-center shrink-0 mt-0.5">
+            <i data-lucide="${s.icon}" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-white leading-none inline-block" dir="ltr">${s.num}</div>
+            <div class="text-xs text-white/80 mt-1.5 leading-snug">${s.label}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderAwards() {
+      const t = DATA[state.lang];
+      const filtersEl = document.getElementById('award-filters');
+      filtersEl.innerHTML = t.awardFilters.map(f => `
+        <button type="button" data-award-filter="${f.id}" class="award-filter-btn px-3.5 py-1.5 rounded-xl border text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ${state.awardFilter === f.id ? 'tab-btn-active' : 'tab-btn-inactive'}">
+          ${f.label}
+        </button>
+      `).join('');
+
+      filtersEl.querySelectorAll('.award-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.awardFilter = btn.dataset.awardFilter;
+          renderAwards();
+          if (window.lucide) window.lucide.createIcons();
+        });
+      });
+
+      const filtered = state.awardFilter === 'all' ? t.awards : t.awards.filter(a => a.category === state.awardFilter);
+      document.getElementById('awards-grid').innerHTML = filtered.map(a => `
+        <article class="card-surface rounded-2xl p-5 flex flex-col justify-between gap-4 ${a.featured ? 'ring-1 ring-[#C9A24D]/50' : ''}">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold ${a.featured ? 'badge-accent' : 'badge-brand'}">
+                <i data-lucide="${a.category === 'international' ? 'globe' : a.category === 'national' ? 'award' : 'graduation-cap'}" class="w-3.5 h-3.5"></i>
+                ${a.badge}
+              </span>
+              <span class="text-xs font-medium text-muted">${a.date}</span>
+            </div>
+            <div>
+              <div class="text-lg font-bold text-accent-ink">${a.rank}</div>
+              <h3 class="font-bold text-brand text-base mt-0.5 leading-snug">${a.title}</h3>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-theme text-xs text-muted flex items-center gap-1.5">
+            <i data-lucide="building-2" class="w-3.5 h-3.5 shrink-0"></i>
+            <span>${a.org}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderCurriculum() {
+      const t = DATA[state.lang];
+      const tabsEl = document.getElementById('curriculum-tabs');
+      tabsEl.innerHTML = t.curriculumLevels.map(lvl => `
+        <button type="button" data-level="${lvl.id}" class="curr-tab-btn text-start p-4 rounded-2xl border transition-all ${state.curriculumLevel === lvl.id ? 'tab-btn-active' : 'tab-btn-inactive'}">
+          <div class="text-xs font-bold uppercase tracking-wider ${state.curriculumLevel === lvl.id ? 'text-[#E8C97E]' : 'text-accent-ink'}">${lvl.tag}</div>
+          <div class="font-bold text-base mt-1">${lvl.title}</div>
+        </button>
+      `).join('');
+
+      tabsEl.querySelectorAll('.curr-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.curriculumLevel = Number(btn.dataset.level);
+          renderCurriculum();
+          if (window.lucide) window.lucide.createIcons();
+        });
+      });
+
+      const active = t.curriculumLevels[state.curriculumLevel];
+      document.getElementById('curriculum-detail').innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-7 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full badge-brand text-xs font-bold">${active.tag}</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-brand">${active.title}</h3>
+            <p class="text-sm font-semibold text-accent-ink">${active.subtitle}</p>
+            <p class="text-sm sm:text-base text-body leading-relaxed text-justify">${active.description}</p>
+          </div>
+          <div class="lg:col-span-5 card-surface rounded-2xl p-5 space-y-3">
+            ${active.highlights.map(h => `
+              <div class="flex items-start gap-2.5 text-sm text-main">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand shrink-0 mt-1"></i>
+                <span>${h}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderExperience() {
+      const t = DATA[state.lang];
+      const filtersEl = document.getElementById('exp-filters');
+      filtersEl.innerHTML = t.expFilters.map(f => `
+        <button type="button" data-exp-filter="${f.id}" class="exp-filter-btn px-3.5 py-1.5 rounded-xl border text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ${state.expFilter === f.id ? 'tab-btn-active' : 'tab-btn-inactive'}">
+          ${f.label}
+        </button>
+      `).join('');
+
+      filtersEl.querySelectorAll('.exp-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.expFilter = btn.dataset.expFilter;
+          renderExperience();
+          if (window.lucide) window.lucide.createIcons();
+        });
+      });
+
+      const filtered = state.expFilter === 'all' ? t.experiences : t.experiences.filter(e => e.category === state.expFilter);
+      document.getElementById('experience-list').innerHTML = filtered.map(e => `
+        <article class="card-surface rounded-2xl p-6 space-y-3 flex flex-col justify-between">
+          <div class="space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded-lg badge-brand text-xs font-bold">${e.duration}</span>
+              <span class="text-xs font-medium text-muted">${e.period}</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg text-brand">${e.role}</h3>
+              <div class="text-sm font-semibold text-accent-ink mt-0.5">${e.org}</div>
+            </div>
+            <p class="text-sm text-body leading-relaxed text-justify">${e.desc}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderEducation() {
+      const t = DATA[state.lang];
+      document.getElementById('education-timeline').innerHTML = t.education.map(ed => `
+        <article class="card-surface rounded-2xl p-6 space-y-3 ${ed.current ? 'ring-1 ring-[#C9A24D]/60' : ''}">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold ${ed.current ? 'btn-brand' : 'badge-accent'}">
+              <i data-lucide="${ed.current ? 'sparkles' : 'calendar'}" class="w-3.5 h-3.5"></i>
+              ${ed.period}
+            </span>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg text-brand">${ed.degree}</h3>
+            <div class="text-sm font-semibold text-accent-ink mt-0.5">${ed.field}</div>
+            <div class="text-xs font-medium text-muted mt-1 flex items-center gap-1.5">
+              <i data-lucide="landmark" class="w-3.5 h-3.5"></i>
+              <span>${ed.inst}</span>
+            </div>
+          </div>
+          <p class="text-sm text-body leading-relaxed text-justify">${ed.desc}</p>
+        </article>
+      `).join('');
+    }
+
+    function renderLanguages() {
+      const t = DATA[state.lang];
+      document.getElementById('languages-grid').innerHTML = t.languages.map(l => `
+        <div class="card-surface rounded-2xl p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-base text-brand">${l.name}</h3>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full badge-brand">${l.level}</span>
+          </div>
+          <div class="w-full h-2 rounded-full progress-track overflow-hidden">
+            <div class="h-full rounded-full progress-fill" style="width: ${l.pct}%"></div>
+          </div>
+          <p class="text-xs text-muted leading-relaxed">${l.note}</p>
+        </div>
+      `).join('');
+
+      document.getElementById('translation-pairs').innerHTML = t.translationPairs.map(p => `
+        <div class="p-3.5 rounded-xl bg-black/20 border border-white/12 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2 font-bold text-sm text-white">
+            <span>${p.from}</span>
+            <i data-lucide="${t.dir === 'rtl' ? 'arrow-left' : 'arrow-right'}" class="w-4 h-4 text-[#E8C97E]"></i>
+            <span>${p.to}</span>
+          </div>
+          <span class="text-xs text-white/80">${p.tag}</span>
+        </div>
+      `).join('');
+    }
+
+    function renderPersonalDetails() {
+      const t = DATA[state.lang];
+      document.getElementById('label-toggle-personal').textContent = state.showFamilyDetails ? t.toggleHideFamily : t.toggleShowFamily;
+      document.getElementById('icon-toggle-wrap').innerHTML = `<i data-lucide="${state.showFamilyDetails ? 'eye-off' : 'eye'}" class="w-4 h-4"></i>`;
+
+      const visibleFields = t.personalFields.filter(f => state.showFamilyDetails || !f.family);
+      document.getElementById('personal-details-grid').innerHTML = visibleFields.map(f => `
+        <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+          <div class="sm:col-span-4 text-xs sm:text-sm font-semibold text-muted">${f.label}</div>
+          <div class="sm:col-span-8 text-sm sm:text-base font-medium text-main">${f.value}</div>
+        </div>
+      `).join('');
+    }
+
+    // Event Listeners
+    document.querySelectorAll('.swatch-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.theme = btn.dataset.themePick;
+        applyThemeAndMode();
+        showToast(THEME_META[state.theme][state.lang]);
+      });
+    });
+
+    document.getElementById('btn-mode-toggle').addEventListener('click', () => {
+      state.mode = state.mode === 'light' ? 'dark' : 'light';
+      applyThemeAndMode();
+      showToast(state.mode === 'dark' ? DATA[state.lang].toastNight : DATA[state.lang].toastDay);
+    });
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.lang = btn.dataset.lang;
+        renderAll();
+      });
+    });
+
+    document.getElementById('btn-print').addEventListener('click', () => window.print());
+
+    document.getElementById('btn-mobile-menu').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+      });
+    });
+
+    document.getElementById('btn-open-download').addEventListener('click', openModal);
+    document.getElementById('btn-hero-download').addEventListener('click', openModal);
+    document.getElementById('btn-mobile-download').addEventListener('click', openModal);
+    document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+    document.getElementById('download-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'download-modal') closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+    document.querySelectorAll('.dl-action-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.dlMode === 'file') {
+          downloadFormattedCV(btn.dataset.dlLang);
+        } else {
+          printInLanguage(btn.dataset.dlLang);
+        }
+      });
+    });
+
+    document.getElementById('btn-toggle-personal').addEventListener('click', () => {
+      state.showFamilyDetails = !state.showFamilyDetails;
+      renderPersonalDetails();
+      if (window.lucide) window.lucide.createIcons();
+    });
+
+    document.getElementById('btn-copy-phone').addEventListener('click', () => {
+      copyText('+201556939098', DATA[state.lang].toastCopiedPhone);
+    });
+
+    document.getElementById('btn-copy-email').addEventListener('click', () => {
+      copyText('mdtawhidulislamubaidullah1043@gmail.com', DATA[state.lang].toastCopiedEmail);
+    });
+
+    document.getElementById('btn-copy-summary').addEventListener('click', () => {
+      const t = DATA[state.lang];
+      copyText(`${t.heroName}\n${t.heroTitle}\nWhatsApp: +201556939098\nEmail: mdtawhidulislamubaidullah1043@gmail.com`, t.toastCopiedCard);
+    });
+
+    renderAll();
+  </script>
+<div style="text-align:center;padding:22px 16px;font-family:sans-serif;font-size:14px;opacity:.85">Design by <a href="https://share.google/hZ7Np3weIMCv2amFj" target="_blank" rel="noopener" style="color:#15803d;font-weight:700;text-decoration:none">Inzamul Haque</a></div></body>
+</html>
